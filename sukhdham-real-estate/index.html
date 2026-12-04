@@ -44,7 +44,8 @@
         }
       }
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
+      html { scroll-behavior: smooth; overflow-x: clip; }
+      body { overflow-x: clip; }
       body {
         margin: 0;
         font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -65,7 +66,8 @@
         border-bottom: 1px solid var(--line);
       }
       .header-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
-      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); min-width: 0; }
+      .brand > span:last-child { min-width: 0; }
       .brand-mark {
         width: 40px; height: 40px; flex: none;
         display: grid; place-items: center;
@@ -86,10 +88,18 @@
       }
       @media (min-width: 820px) { nav.main { display: flex; } }
       @media (max-width: 560px) {
-        .brand-mark { width: 34px; height: 34px; font-size: 17px; border-radius: 8px; }
-        .brand-name { font-size: 16.5px; }
-        .brand-sub { font-size: 10px; white-space: nowrap; }
-        .header-call { padding: 9px 13px; font-size: 14px; white-space: nowrap; }
+        .wrap { padding: 0 14px; }
+        .header-in { gap: 10px; }
+        .brand { gap: 9px; }
+        .brand-mark { width: 32px; height: 32px; font-size: 16px; border-radius: 8px; }
+        .brand-name { font-size: 15px; white-space: nowrap; }
+        .brand-sub { font-size: 9.5px; white-space: nowrap; letter-spacing: 0.02em; }
+        .header-call { padding: 8px 11px; font-size: 13.5px; white-space: nowrap; flex: none; gap: 6px; }
+        .header-call svg { width: 14px; height: 14px; }
+      }
+      @media (max-width: 340px) {
+        .brand-sub { display: none; }
+        .brand-name { font-size: 14px; }
       }
 
       /* Hero */
