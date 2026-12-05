@@ -150,31 +150,29 @@ footer a{color:var(--muted)}
 {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Unique Associates","telephone":"+91 98108 75610","address":{"@type":"PostalAddress","streetAddress":"A-1/95","addressLocality":"Delhi","addressCountry":"IN"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0"},"sameAs":["https://www.instagram.com/nareshpapneja"]}
 </script>
 <style>
-/* --- logo + floating contact icons (added 2026-12-05) --- */
+/* --- logo + header icons (added 2026-12-05) --- */
 a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
 .rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
 .rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
 .rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 .rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 @media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.rfab-cluster{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;flex-direction:column;gap:10px}
-.rfab{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.28);border:0;cursor:pointer;padding:0;text-decoration:none}
-.rfab svg{width:22px;height:22px;display:block}
-.rfab:active{transform:scale(.94)}
-.rfab-call{background:#256544!important}
-.rfab-wa{background:#25d366!important}
-.rfab-other{background:#1f2937!important}
+.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
+.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
+.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
+.hdr-call{background:#256544!important}
+.hdr-wa{background:#25d366!important}
 </style></head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Unique Associates — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#256544 0%,#1a4830 100%);color:#ffffff">UN</span><span class="rlg-word"><span class="rlg-name">Unique Associates</span><span class="rlg-sub">Real Estate · Delhi</span></span></a>
+    <a class="brand" href="#top" aria-label="Unique Associates — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#256544 0%,#1a4830 100%);color:#ffffff">UN</span><span class="rlg-word"><span class="rlg-name">Unique Associates</span><span class="rlg-sub">Real Estate · Delhi</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919810875610" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919810875610?text=Hello%20Unique%20Associates%2C%20I%20am%20interested%20in%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
     <nav class="navlinks" aria-label="Main">
       <a href="#about">About</a><a href="#services">Services</a><a href="#areas">Areas</a><a href="#contact">Contact</a>
     </nav>
     <div class="navcta">
-      <a class="btn btn-ghost" href="tel:+919810875610">Call</a>
-      <a class="btn btn-wa" href="https://wa.me/919810875610?text=Hello%20Unique%20Associates%2C%20I%20am%20interested%20in%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener">WhatsApp</a>
+      
+      
     </div>
   </div>
 </header>
@@ -187,10 +185,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span> Rated <strong>5.0 on Google</strong></div>
         <h1 style="margin-top:18px">Find the right property in Delhi — <em>without the runaround.</em></h1>
         <p class="sub">Unique Associates helps you buy, sell and rent homes and commercial property across Delhi. One call, honest guidance, and options matched to your budget and location — not a long list of unsuitable listings.</p>
-        <div class="hero-actions">
-          <a class="btn btn-call" href="tel:+919810875610">☎ Call +91 98108 75610</a>
-          <a class="btn btn-wa" href="https://wa.me/919810875610?text=Hello%20Unique%20Associates%2C%20I%20am%20interested%20in%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener">💬 WhatsApp Us</a>
-        </div>
+        
         <div class="trust"><span>Buy · Sell · Rent</span><span>Residential &amp; commercial</span><span>Delhi-wide enquiries</span></div>
       </div>
       <div class="hero-photo">
@@ -284,12 +279,12 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         <div class="card">
           <h3>Unique Associates</h3>
           <div class="row"><i>📍</i><div><b>Address</b><span>A-1/95, Delhi</span><br><a class="val" href="https://www.google.com/maps/search/?api=1&amp;query=Unique+Associates+A-1%2F95+Delhi" target="_blank" rel="noopener">Open in Google Maps →</a></div></div>
-          <div class="row"><i>☎</i><div><b>Phone</b><a class="val" href="tel:+919810875610">+91 98108 75610</a></div></div>
+          <div class="row"><i>☎</i><div><b>Phone</b><span>+91 98108 75610</span></div></div>
           <div class="row"><i>🕐</i><div><b>Opening Hours</b><span>Please call to confirm today's timings and book a visit.</span></div></div>
           <div class="row"><i>★</i><div><b>Google Rating</b><span>5.0 ★★★★★ on Google</span></div></div>
           <div class="row"><i>📷</i><div><b>Instagram</b><a class="val" href="https://www.instagram.com/nareshpapneja" target="_blank" rel="noopener">@nareshpapneja</a></div></div>
-          <a class="btn btn-call" href="tel:+919810875610">☎ Call Now</a>
-          <a class="btn btn-wa" href="https://wa.me/919810875610?text=Hello%20Unique%20Associates%2C%20I%20am%20interested%20in%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+          
+          
           <p class="note" style="margin-top:12px">For today's availability and property visits, please call or message — we will confirm a time that suits you.</p>
         </div>
         <div class="card">
@@ -313,11 +308,9 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
 <footer>
   <div class="wrap">
     <span>© Unique Associates, A-1/95, Delhi</span>
-    <span><a href="tel:+919810875610">+91 98108 75610</a> · <a href="https://www.instagram.com/nareshpapneja" target="_blank" rel="noopener">Instagram</a></span>
+    <span><span>+91 98108 75610</span> · <a href="https://www.instagram.com/nareshpapneja" target="_blank" rel="noopener">Instagram</a></span>
   </div>
 </footer>
-
-<div class="rfab-cluster" aria-label="Quick contact"><a class="rfab rfab-call" href="tel:+919810875610" aria-label="Call now"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="rfab rfab-wa" href="https://wa.me/919810875610?text=Hello%20Unique%20Associates%2C%20I%20am%20interested%20in%20a%20property%20in%20Delhi.%20Please%20share%20details." aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
 
 <script>
 document.getElementById('enquiryForm').addEventListener('submit', function(e){
