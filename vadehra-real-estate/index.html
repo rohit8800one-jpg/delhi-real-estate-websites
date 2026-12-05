@@ -302,6 +302,21 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
 .hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
 .hdr-call{background:#2a5240!important}
 .hdr-wa{background:#25d366!important}
+
+.blog-sec{padding:56px 0}
+.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
+.blog-sec h2{font-size:30px;margin:8px 0 6px}
+.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
+.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.blog-thumb{height:132px;background:linear-gradient(135deg,#2a5240 0%,#1e3b2e 100%);display:flex;align-items:flex-end;padding:12px}
+.blog-chip{display:inline-block;background:rgba(255,255,255,.92);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.blog-body{padding:16px 16px 18px}
+.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
+.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
+.blog-meta{font-size:12px;opacity:.6}
+.blog-more{font-size:13px;font-weight:700;color:#2a5240}
 </style></head>
 <body>
 
@@ -327,7 +342,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
       <a href="#collections">Collections</a>
       <a href="#areas">Areas</a>
       <a href="#contact">Contact</a>
-    </nav>
+    <a href="#insights">Insights</a></nav>
     <div class="navcta">
       <a class="btn btn-ghost" href="https://www.instagram.com/vadehrarealestate" target="_blank" rel="noopener">Instagram</a>
       
@@ -567,7 +582,30 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="contact-sec">
+  
+<section class="blog-sec" id="insights"><div class="wrap">
+<div class="blog-eyebrow">Insights &amp; News</div>
+<h2>Insights &amp; News</h2>
+<p class="blog-sub">Practical guides and market updates from Vadehra Real Estate — written for buyers and sellers in Jor Bagh, New Delhi.</p>
+<div class="blog-grid">
+<a class="blog-card" href="blog/buying-first-home-area.html">
+<div class="blog-thumb"><span class="blog-chip">Buying Guide</span></div>
+<div class="blog-body"><h3>Buying Your First Home in Jor Bagh, New Delhi: A Simple Guide</h3>
+<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
+<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/delhi-ncr-market-update.html">
+<div class="blog-thumb"><span class="blog-chip">Market Update</span></div>
+<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
+<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
+<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
+<div class="blog-thumb"><span class="blog-chip">Selling Guide</span></div>
+<div class="blog-body"><h3>Selling a Property in Jor Bagh, New Delhi? A Practical Checklist</h3>
+<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
+<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
+<div class="blog-more">Read article &rarr;</div></div></a>
+</div></div></section>
+<section id="contact" class="contact-sec">
     <div class="wrap">
       <div class="sec-head reveal">
         <div class="eyebrow">Get In Touch</div>
