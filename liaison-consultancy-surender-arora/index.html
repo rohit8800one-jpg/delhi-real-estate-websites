@@ -214,34 +214,29 @@
   @media(max-width:860px){.stickybar{display:flex}}
 </style>
 <style>
-/* --- logo + floating contact icons (added 2026-12-05) --- */
+/* --- logo + header icons (added 2026-12-05) --- */
 a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
 .rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
 .rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
 .rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 .rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 @media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.rfab-cluster{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;flex-direction:column;gap:10px}
-.rfab{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.28);border:0;cursor:pointer;padding:0;text-decoration:none}
-.rfab svg{width:22px;height:22px;display:block}
-.rfab:active{transform:scale(.94)}
-.rfab-call{background:#2a4a73!important}
-.rfab-wa{background:#25d366!important}
-.rfab-other{background:#1f2937!important}
+.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
+.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
+.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
+.hdr-call{background:#2a4a73!important}
+.hdr-wa{background:#25d366!important}
 </style></head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Liaison Consultancy Services — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#2a4a73 0%,#1e3552 100%);color:#ffffff">LI</span><span class="rlg-word"><span class="rlg-name">Liaison Consultancy Services</span><span class="rlg-sub">Connaught Place, New Delhi</span></span></a>
+    <a class="brand" href="#top" aria-label="Liaison Consultancy Services — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#2a4a73 0%,#1e3552 100%);color:#ffffff">LI</span><span class="rlg-word"><span class="rlg-name">Liaison Consultancy Services</span><span class="rlg-sub">Connaught Place, New Delhi</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919910363339" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919910363339?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20a%20property." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
     <nav class="nav-links" aria-label="Main">
       <a class="navlink" href="#about">About</a>
       <a class="navlink" href="#services">Services</a>
       <a class="navlink" href="#contact">Contact</a>
-      <a class="btn btn-call btn-sm" href="tel:+919910363339">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        +91 99103 63339
-      </a>
+      
     </nav>
   </div>
 </header>
@@ -255,16 +250,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         <span class="eyebrow">Real Estate Consultancy · New Delhi</span>
         <h1>Property advice you can <em>speak to directly.</em></h1>
         <p class="hero-lead">Liaison Consultancy Services helps you <strong>buy, sell and rent</strong> property with clear, personal guidance — from your first enquiry to the final paperwork. Speak directly with <strong>Surender Arora</strong> at our Connaught Place office.</p>
-        <div class="hero-cta">
-          <a class="btn btn-call" href="tel:+919910363339">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call +91 99103 63339
-          </a>
-          <a class="btn btn-wa" href="https://wa.me/919910363339?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20a%20property." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.25-1.47.49-.75.49-1.39.34-1.52-.15-.13-.3-.22-.6-.37ZM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
-            WhatsApp Us
-          </a>
-        </div>
+        
         <p class="hero-note">No obligation — a short conversation is the best way to start.</p>
       </div>
       <div class="hero-media">
@@ -289,7 +275,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         </div>
         <div class="strip-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <div><small>Call or WhatsApp</small><strong><a href="tel:+919910363339">+91 99103 63339</a></strong></div>
+          <div><small>Call or WhatsApp</small><strong><span>+91 99103 63339</span></strong></div>
         </div>
         <div class="strip-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -317,10 +303,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
           </div>
         </div>
         <p>Surender Arora is your point of contact at Liaison Consultancy Services. Reach out to him directly to discuss buying, selling or renting a property, and to arrange a meeting at the Connaught Place office.</p>
-        <a class="btn btn-wa" href="https://wa.me/919910363339?text=Hello%20Mr.%20Arora%2C%20I%20would%20like%20to%20discuss%20a%20property%20requirement." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.25-1.47.49-.75.49-1.39.34-1.52-.15-.13-.3-.22-.6-.37ZM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
-          Message Surender Arora
-        </a>
+        
       </aside>
     </div>
   </section>
@@ -343,7 +326,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>Guidance on options and viewings</li>
             <li>Support through negotiation and paperwork</li>
           </ul>
-          <a class="btn btn-call" href="tel:+919910363339">Discuss Buying</a>
+          
         </article>
         <article class="card">
           <span class="num">02 — SELL</span>
@@ -355,7 +338,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>Help handling buyer enquiries</li>
             <li>Guidance through documentation and closure</li>
           </ul>
-          <a class="btn btn-call" href="tel:+919910363339">Discuss Selling</a>
+          
         </article>
         <article class="card">
           <span class="num">03 — RENT</span>
@@ -367,7 +350,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>For owners: discuss letting your property</li>
             <li>Clear discussion of terms before you proceed</li>
           </ul>
-          <a class="btn btn-call" href="tel:+919910363339">Discuss Renting</a>
+          
         </article>
       </div>
     </div>
@@ -404,9 +387,9 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <strong>Surender Arora</strong>
             <span>419, Antriksh Bhawan, 22 Kasturba Gandhi Marg,<br />Connaught Place, New Delhi</span>
           </div>
-          <p>Phone: <a href="tel:+919910363339"><strong>+91 99103 63339</strong></a></p>
+          <p>Phone: <span>+91 99103 63339</span></p>
           <div class="panel-actions">
-            <a class="btn btn-call" href="tel:+919910363339">Call Now</a>
+            
             <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=419%2C%20Antriksh%20Bhawan%2C%2022%20Kasturba%20Gandhi%20Marg%2C%20Connaught%20Place%2C%20New%20Delhi" target="_blank" rel="noopener">Get Directions</a>
           </div>
         </div>
@@ -448,10 +431,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
       <div class="cta">
         <h2>Thinking about a property move?</h2>
         <p>Start with a conversation. Call Surender Arora at Liaison Consultancy Services and discuss your requirement directly — buying, selling or renting.</p>
-        <div class="hero-cta">
-          <a class="btn btn-wa" href="https://wa.me/919910363339" target="_blank" rel="noopener">Chat on WhatsApp</a>
-          <a class="btn btn-ghost" href="tel:+919910363339">Call +91 99103 63339</a>
-        </div>
+        
       </div>
     </div>
   </section>
@@ -467,12 +447,10 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
     <p>419, Antriksh Bhawan, 22 Kasturba Gandhi Marg,<br />Connaught Place, New Delhi</p>
     <div>
       <p>Surender Arora</p>
-      <a href="tel:+919910363339">+91 99103 63339</a>
+      <span>+91 99103 63339</span>
     </div>
   </div>
 </footer>
-
-<div class="rfab-cluster" aria-label="Quick contact"><a class="rfab rfab-call" href="tel:+919910363339" aria-label="Call now"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="rfab rfab-wa" href="https://wa.me/919910363339" aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
 
 <script>
   document.getElementById('enquiryForm').addEventListener('submit', function (e) {
