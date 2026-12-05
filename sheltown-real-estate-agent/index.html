@@ -215,35 +215,27 @@
   }
 </style>
 <style>
-/* --- logo + floating contact icons (added 2026-12-05) --- */
+/* --- logo + header icons (added 2026-12-05) --- */
 a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
 .rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
 .rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
 .rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 .rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 @media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.rfab-cluster{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;flex-direction:column;gap:10px}
-.rfab{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.28);border:0;cursor:pointer;padding:0;text-decoration:none}
-.rfab svg{width:22px;height:22px;display:block}
-.rfab:active{transform:scale(.94)}
-.rfab-call{background:#1c5c43!important}
-.rfab-wa{background:#25d366!important}
-.rfab-other{background:#1f2937!important}
+.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
+.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
+.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
+.hdr-call{background:#1c5c43!important}
+.hdr-wa{background:#25d366!important}
 </style></head>
 <body>
 
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#top"><span class="rlg-badge" style="background:linear-gradient(135deg,#1c5c43 0%,#144230 100%);color:#ffffff">SH</span><span class="rlg-word"><span class="rlg-name">Sheltown</span><span class="rlg-sub">Real Estate Agent · Malviya Nagar</span></span></a>
+    <a class="brand" href="#top"><span class="rlg-badge" style="background:linear-gradient(135deg,#1c5c43 0%,#144230 100%);color:#ffffff">SH</span><span class="rlg-word"><span class="rlg-name">Sheltown</span><span class="rlg-sub">Real Estate Agent · Malviya Nagar</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+917428770297" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20am%20looking%20for%20a%20property%20in%20Malviya%20Nagar." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
     <nav class="top-actions" aria-label="Quick contact">
-      <a class="btn btn-call" href="tel:+917428770297">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Call
-      </a>
-      <a class="btn btn-wa" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20am%20looking%20for%20a%20property%20in%20Malviya%20Nagar." target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.26-1.62.5-.9.5-1.67.35-1.83-.15-.16-.55-.25-.85-.4M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.47-8.41"/></svg>
-        WhatsApp
-      </a>
+      
+      
     </nav>
   </div>
 </header>
@@ -257,16 +249,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         <div>
           <h1>Buy, sell or rent a home in <em>Malviya Nagar</em> — with an agent who works these streets daily.</h1>
           <p class="lede">Sheltown is a local real estate agency based on Malviya Nagar Road, South Delhi. Tell us what you are looking for, and we will line up genuine options — no time wasted on homes that do not fit.</p>
-          <div class="hero-ctas">
-            <a class="btn btn-call" href="tel:+917428770297">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Call +91 74287 70297
-            </a>
-            <a class="btn btn-wa" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20am%20looking%20for%20a%20property%20in%20Malviya%20Nagar." target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.26-1.62.5-.9.5-1.67.35-1.83-.15-.16-.55-.25-.85-.4M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.47-8.41"/></svg>
-              WhatsApp Us
-            </a>
-          </div>
+          
           <p class="status" id="openStatus"><span class="dot" aria-hidden="true"></span><span id="openStatusText">Checking today's hours…</span></p>
         </div>
         <div class="hero-photo">
@@ -316,7 +299,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>Accompanied site visits</li>
             <li>Negotiation and documentation support</li>
           </ul>
-          <a class="card-link" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20want%20to%20buy%20a%20home." target="_blank" rel="noopener">Ask about buying →</a>
+          
         </article>
         <article class="card">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 3l9 6.5V21a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"/></svg></div>
@@ -327,7 +310,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>Buyer screening and visit management</li>
             <li>Support through agreement and registry</li>
           </ul>
-          <a class="card-link" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20want%20to%20sell%20my%20property." target="_blank" rel="noopener">Ask about selling →</a>
+          
         </article>
         <article class="card">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L19 3.5m-4.5 1.5L18 8.5"/></svg></div>
@@ -338,7 +321,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li>Quick move-in coordination</li>
             <li>Rental agreement assistance</li>
           </ul>
-          <a class="card-link" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20am%20looking%20for%20a%20rental%20home." target="_blank" rel="noopener">Ask about renting →</a>
+          
         </article>
       </div>
     </div>
@@ -406,10 +389,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
             Get Directions
           </a>
-          <a class="btn btn-call" href="tel:+917428770297">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call the Office
-          </a>
+          
         </div>
       </div>
     </div>
@@ -423,16 +403,10 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
           <h2>Tell us what you are looking for</h2>
           <p>One call or one WhatsApp message is enough to start. Share your budget, preferred area and timeline — we will respond with matching options.</p>
         </div>
-        <a class="phone" href="tel:+917428770297">+91 74287 70297</a>
+        <span>+91 74287 70297</span>
         <div class="contact-actions">
-          <a class="btn btn-call" href="tel:+917428770297">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now
-          </a>
-          <a class="btn btn-wa" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20have%20a%20property%20enquiry." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.26-1.62.5-.9.5-1.67.35-1.83-.15-.16-.55-.25-.85-.4M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.47-8.41"/></svg>
-            WhatsApp Us
-          </a>
+          
+          
         </div>
         <p style="color:var(--ink-2)">Prefer to visit first? The office is open Monday to Saturday, 8:00 AM – 6:30 PM, and Sunday, 9:00 AM – 6:30 PM.</p>
       </div>
@@ -479,16 +453,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
   </div>
 </footer>
 
-<div class="callbar" aria-label="Call or message Sheltown">
-  <a class="btn btn-call" href="tel:+917428770297">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:18px;height:18px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-    Call Now
-  </a>
-  <a class="btn btn-wa" href="https://wa.me/917428770297?text=Hello%20Sheltown%2C%20I%20have%20a%20property%20enquiry." target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.26-1.62.5-.9.5-1.67.35-1.83-.15-.16-.55-.25-.85-.4M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.82 9.82 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.47-8.41"/></svg>
-    WhatsApp
-  </a>
-</div>
+
 
 <script>
 (function(){

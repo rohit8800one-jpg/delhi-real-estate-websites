@@ -278,35 +278,30 @@
       }
     </style>
   <style>
-/* --- logo + floating contact icons (added 2026-12-05) --- */
+/* --- logo + header icons (added 2026-12-05) --- */
 a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
 .rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
 .rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
 .rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 .rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 @media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.rfab-cluster{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;flex-direction:column;gap:10px}
-.rfab{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.28);border:0;cursor:pointer;padding:0;text-decoration:none}
-.rfab svg{width:22px;height:22px;display:block}
-.rfab:active{transform:scale(.94)}
-.rfab-call{background:#17613c!important}
-.rfab-wa{background:#25d366!important}
-.rfab-other{background:#1f2937!important}
+.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
+.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
+.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
+.hdr-call{background:#17613c!important}
+.hdr-wa{background:#25d366!important}
 </style></head>
   <body>
     <header>
       <div class="wrap header-in">
-        <a class="brand" href="#top" aria-label="Kundan Property Dealer — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#17613c 0%,#10452b 100%);color:#ffffff">KU</span><span class="rlg-word"><span class="rlg-name">Kundan Property Dealer</span><span class="rlg-sub">Karol Bagh · New Delhi</span></span></a>
+        <a class="brand" href="#top" aria-label="Kundan Property Dealer — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#17613c 0%,#10452b 100%);color:#ffffff">KU</span><span class="rlg-word"><span class="rlg-name">Kundan Property Dealer</span><span class="rlg-sub">Karol Bagh · New Delhi</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919810002632" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919810002632?text=Hello%2C%20I%20am%20looking%20for%20a%20property%20in%20Karol%20Bagh.%20Please%20share%20available%20options." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
         <nav class="main" aria-label="Main">
           <a href="#services">Services</a>
           <a href="#about">About</a>
           <a href="#areas">Areas</a>
           <a href="#visit">Visit Us</a>
         </nav>
-        <a class="btn btn-call btn-sm header-call" href="tel:+919810002632">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          +91 98100 02632
-        </a>
+        
       </div>
     </header>
 
@@ -318,16 +313,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <span class="hero-loc">Real Estate Agent · Karol Bagh</span>
             <h1>Buy, sell or rent a property in <em>Karol Bagh</em> — with a dealer who knows every lane.</h1>
             <p class="hero-lede">Kundan Property Dealer helps you find flats, builder floors, houses and shops across Karol Bagh and Central Delhi — and helps owners sell or rent out their property at the right value.</p>
-            <div class="hero-ctas">
-              <a class="btn btn-call" href="tel:+919810002632">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                Call +91 98100 02632
-              </a>
-              <a class="btn btn-wa" href="https://wa.me/919810002632?text=Hello%2C%20I%20am%20looking%20for%20a%20property%20in%20Karol%20Bagh.%20Please%20share%20available%20options." target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-                WhatsApp Us
-              </a>
-            </div>
+            
             <div class="hero-facts">
               <span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -490,19 +476,13 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                   <div>
                     <div class="label">Phone</div>
-                    <a class="value" href="tel:+919810002632">+91 98100 02632</a>
+                    <span>+91 98100 02632</span>
                   </div>
                 </div>
               </div>
               <div class="contact-ctas">
-                <a class="btn btn-call" href="tel:+919810002632">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                  Call Now
-                </a>
-                <a class="btn btn-wa" href="https://wa.me/919810002632?text=Hello%2C%20I%20have%20a%20property%20enquiry." target="_blank" rel="noopener">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-                  WhatsApp
-                </a>
+                
+                
                 <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Kundan+Property+Dealer+4752+Hardhyan+Singh+Road+Karol+Bagh+New+Delhi" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
                   Get Directions
@@ -564,21 +544,12 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
       <div class="wrap foot-in">
         <strong>Kundan Property Dealer</strong>
         <span>4752, Hardhyan Singh Road, Karol Bagh, New Delhi – 110005</span>
-        <span>Phone: <a href="tel:+919810002632">+91 98100 02632</a></span>
+        <span>Phone: <span>+91 98100 02632</span></span>
         <span>Open daily 10:30 AM – 8:30 PM</span>
       </div>
     </footer>
 
-    <div class="callbar" aria-label="Quick contact">
-      <a class="cb-call" href="tel:+919810002632">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Call Now
-      </a>
-      <a class="cb-wa" href="https://wa.me/919810002632?text=Hello%2C%20I%20have%20a%20property%20enquiry." target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-        WhatsApp
-      </a>
-    </div>
+    
 
     <script>
       (function () {
