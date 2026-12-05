@@ -161,35 +161,30 @@
       @media(min-width:760px){.sticky-bar{display:none}}
     </style>
   <style>
-/* --- logo + floating contact icons (added 2026-12-05) --- */
+/* --- logo + header icons (added 2026-12-05) --- */
 a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
 .rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
 .rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
 .rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 .rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
 @media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.rfab-cluster{position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;flex-direction:column;gap:10px}
-.rfab{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.28);border:0;cursor:pointer;padding:0;text-decoration:none}
-.rfab svg{width:22px;height:22px;display:block}
-.rfab:active{transform:scale(.94)}
-.rfab-call{background:#1e5a41!important}
-.rfab-wa{background:#25d366!important}
-.rfab-other{background:#1f2937!important}
+.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
+.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
+.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
+.hdr-call{background:#1e5a41!important}
+.hdr-wa{background:#25d366!important}
 </style></head>
   <body>
     <header>
       <div class="wrap bar">
-        <a class="brand" href="#top" aria-label="Sahil Associate — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#1e5a41 0%,#15402e 100%);color:#ffffff">SA</span><span class="rlg-word"><span class="rlg-name">Sahil Associate</span><span class="rlg-sub">Real Estate · Delhi</span></span></a>
+        <a class="brand" href="#top" aria-label="Sahil Associate — home"><span class="rlg-badge" style="background:linear-gradient(135deg,#1e5a41 0%,#15402e 100%);color:#ffffff">SA</span><span class="rlg-word"><span class="rlg-name">Sahil Associate</span><span class="rlg-sub">Real Estate · Delhi</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919911750904" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20am%20looking%20for%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
         <nav class="main" aria-label="Main">
           <a href="#about">About</a>
           <a href="#services">Services</a>
           <a href="#areas">Areas</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a class="call-btn" href="tel:+919911750904">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          +91 99117 50904
-        </a>
+        
       </div>
     </header>
 
@@ -203,14 +198,8 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <h1>Find a home in Delhi you will love to live in.</h1>
             <p>Sahil Associate helps you buy, sell and rent residential property across Delhi — with honest guidance, verified listings and support at every step, from the first visit to the final paperwork.</p>
             <div class="cta-row">
-              <a class="btn btn-call" href="tel:+919911750904">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                Call Now
-              </a>
-              <a class="btn btn-wa" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20am%20looking%20for%20a%20property%20in%20Delhi.%20Please%20share%20details." target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-                WhatsApp Us
-              </a>
+              
+              
               <a class="btn btn-ghost" href="#services">Explore Services</a>
             </div>
             <div class="hero-facts">
@@ -262,7 +251,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
                 <li>Site visits arranged at your convenience</li>
                 <li>Negotiation &amp; documentation support</li>
               </ul>
-              <a class="card-link" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20want%20to%20buy%20a%20property%20in%20Delhi." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+              
             </article>
             <article class="card">
               <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
@@ -273,7 +262,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
                 <li>Access to genuine, ready buyers</li>
                 <li>Complete deal &amp; paperwork assistance</li>
               </ul>
-              <a class="card-link" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20want%20to%20sell%20my%20property%20in%20Delhi." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+              
             </article>
             <article class="card">
               <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
@@ -284,7 +273,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
                 <li>Options across Delhi localities</li>
                 <li>Quick move-in assistance</li>
               </ul>
-              <a class="card-link" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20am%20looking%20for%20a%20rental%20home%20in%20Delhi." target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+              
             </article>
           </div>
           <div class="steps">
@@ -312,7 +301,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <div class="area"><h3>Central Delhi</h3><p>Karol Bagh, Patel Nagar, Rajinder Nagar, Connaught Place surroundings and Old Delhi.</p></div>
             <div class="area"><h3>Delhi NCR</h3><p>Select requirements in Noida, Ghaziabad, Gurugram and Faridabad — ask us on call.</p></div>
           </div>
-          <p class="area-note">Looking in a specific colony or sector that is not listed here? <a href="tel:+919911750904">Call us</a> — if we cannot help directly, we will tell you honestly.</p>
+          <p class="area-note">Looking in a specific colony or sector that is not listed here?  — if we cannot help directly, we will tell you honestly.</p>
         </div>
       </section>
 
@@ -365,7 +354,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
               <ul class="contact-list">
                 <li>
                   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-                  <div><b>Call / WhatsApp</b><a class="val" href="tel:+919911750904">+91 99117 50904</a></div>
+                  <div><b>Call / WhatsApp</b><span>+91 99117 50904</span></div>
                 </li>
                 <li>
                   <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
@@ -381,7 +370,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
                 </li>
               </ul>
               <div class="quick-actions">
-                <a class="btn btn-dark" href="tel:+919911750904">Call Now</a>
+                
                 <a class="btn btn-outline" href="https://www.instagram.com/sahil_associates" target="_blank" rel="noopener">View Instagram</a>
               </div>
             </div>
@@ -393,11 +382,9 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
     <footer>
       <div class="wrap">
         <span>© 2026 Sahil Associate · Real Estate, Delhi</span>
-        <span><a href="tel:+919911750904">+91 99117 50904</a> · <a href="https://www.instagram.com/sahil_associates" target="_blank" rel="noopener">Instagram</a></span>
+        <span><span>+91 99117 50904</span> · <a href="https://www.instagram.com/sahil_associates" target="_blank" rel="noopener">Instagram</a></span>
       </div>
     </footer>
-
-    <div class="rfab-cluster" aria-label="Quick contact"><a class="rfab rfab-call" href="tel:+919911750904" aria-label="Call now"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="rfab rfab-wa" href="https://wa.me/919911750904?text=Hello%20Sahil%20Associate%2C%20I%20am%20looking%20for%20a%20property%20in%20Delhi." aria-label="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div>
 
     <script>
       document.getElementById('enquiryForm').addEventListener('submit', function (e) {
