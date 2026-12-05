@@ -286,12 +286,35 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
 .news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
 .news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
 .news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-</style></head>
+
+/* --- hero dark premium (variant A) --- */
+.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
+ background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
+ linear-gradient(160deg,#092514 0%,#14532d 58%,#14532d 100%);color:#fff}
+.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
+.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
+.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
+ text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
+ border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
+.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
+.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
+.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
+ background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
+ padding:9px 14px;border-radius:999px}
+.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#14532d;font-weight:800;
+ font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
+@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
+.card-link{display:block;text-decoration:none!important;color:inherit!important}
+.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#14532d}
+/* --- named logo image --- */
+.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
+@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style></head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="rlg-badge" style="background:linear-gradient(135deg,#14532d 0%,#0e3b20 100%);color:#ffffff">DP</span><span class="rlg-word"><span class="rlg-name">Delhi Property Dealer</span><span class="rlg-sub">Kirti Nagar · Delhi</span></span></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919999100280" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919999100280" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
+    <a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Delhi Property Dealer logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919999100280" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919999100280" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
     <nav class="nav-links" aria-label="Main">
       <a href="#about">About</a>
       <a href="#services">Services</a>
@@ -305,46 +328,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
 <main id="top">
 
   <!-- HERO -->
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="hero-eyebrow">Property Dealer · Kirti Nagar, Delhi</p>
-        <h1>Buy, sell or rent a property — <em>start with one call.</em></h1>
-        <p class="hero-sub">Delhi Property Dealer helps you with buying, selling and renting property. Tell us what you are looking for, and we will take it from there.</p>
-        
-        <div class="hero-meta">
-          <span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            First Floor Office, Furniture Block, 69/1, Wholesale Line, Kirti Nagar, Delhi
-          </span>
-        </div>
-      </div>
-      <figure class="hero-art" aria-hidden="true" style="margin:0">
-        <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="">
-          <rect x="30" y="120" width="70" height="160" rx="4" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
-          <rect x="120" y="70" width="90" height="210" rx="4" stroke="currentColor" stroke-opacity=".55" stroke-width="2"/>
-          <rect x="230" y="100" width="64" height="180" rx="4" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
-          <rect x="314" y="46" width="96" height="234" rx="4" stroke="currentColor" stroke-opacity=".8" stroke-width="2"/>
-          <rect x="424" y="140" width="40" height="140" rx="4" stroke="currentColor" stroke-opacity=".3" stroke-width="2"/>
-          <g fill="currentColor" fill-opacity=".28">
-            <rect x="136" y="90" width="14" height="14" rx="2"/><rect x="162" y="90" width="14" height="14" rx="2"/><rect x="188" y="90" width="14" height="14" rx="2"/>
-            <rect x="136" y="118" width="14" height="14" rx="2"/><rect x="162" y="118" width="14" height="14" rx="2"/><rect x="188" y="118" width="14" height="14" rx="2"/>
-            <rect x="136" y="146" width="14" height="14" rx="2"/><rect x="162" y="146" width="14" height="14" rx="2"/><rect x="188" y="146" width="14" height="14" rx="2"/>
-            <rect x="136" y="174" width="14" height="14" rx="2"/><rect x="162" y="174" width="14" height="14" rx="2"/><rect x="188" y="174" width="14" height="14" rx="2"/>
-            <rect x="136" y="202" width="14" height="14" rx="2"/><rect x="162" y="202" width="14" height="14" rx="2"/><rect x="188" y="202" width="14" height="14" rx="2"/>
-            <rect x="330" y="66" width="16" height="16" rx="2"/><rect x="358" y="66" width="16" height="16" rx="2"/><rect x="386" y="66" width="16" height="16" rx="2"/>
-            <rect x="330" y="96" width="16" height="16" rx="2"/><rect x="358" y="96" width="16" height="16" rx="2"/><rect x="386" y="96" width="16" height="16" rx="2"/>
-            <rect x="330" y="126" width="16" height="16" rx="2"/><rect x="358" y="126" width="16" height="16" rx="2"/><rect x="386" y="126" width="16" height="16" rx="2"/>
-            <rect x="330" y="156" width="16" height="16" rx="2"/><rect x="358" y="156" width="16" height="16" rx="2"/><rect x="386" y="156" width="16" height="16" rx="2"/>
-            <rect x="330" y="186" width="16" height="16" rx="2"/><rect x="358" y="186" width="16" height="16" rx="2"/><rect x="386" y="186" width="16" height="16" rx="2"/>
-            <rect x="330" y="216" width="16" height="16" rx="2"/><rect x="358" y="216" width="16" height="16" rx="2"/><rect x="386" y="216" width="16" height="16" rx="2"/>
-          </g>
-          <line x1="10" y1="280" x2="470" y2="280" stroke="currentColor" stroke-opacity=".5" stroke-width="2"/>
-        </svg>
-        <figcaption>Residential and commercial property — buying, selling and renting.</figcaption>
-      </figure>
-    </div>
-  </div>
+  <div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Buy, sell or rent a property — start with one call.</h1><p class="hero-lede">Delhi Property Dealer helps you with buying, selling and renting property. Tell us what you are looking for, and we will take it from there.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
 
   <!-- STRIP -->
   <div class="strip" aria-hidden="true">
@@ -404,7 +388,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
         <p>Whatever your property requirement is, start with a conversation. Tell us what you need and we will discuss how we can help.</p>
       </div>
       <div class="cards">
-        <article class="card">
+        <a class="card-link" href="buy.html"><article class="card">
           <div class="icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/><path d="m8 11 2 2 4-4"/></svg>
           </div>
@@ -416,9 +400,9 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Take the discussion forward in person</li>
           </ul>
           
-        </article>
+        <span class="card-more">Learn more &rarr;</span></article></a>
 
-        <article class="card">
+        <a class="card-link" href="sell.html"><article class="card">
           <div class="icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m19 5-7-3-7 3"/><path d="M5 22h14"/><path d="M5 5v13h14V5"/><path d="M9 22v-4a3 3 0 0 1 6 0v4"/></svg>
           </div>
@@ -430,9 +414,9 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Connect with interested buyers</li>
           </ul>
           
-        </article>
+        <span class="card-more">Learn more &rarr;</span></article></a>
 
-        <article class="card">
+        <a class="card-link" href="rent.html"><article class="card">
           <div class="icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 10-10"/><path d="M15 6l3 3"/></svg>
           </div>
@@ -444,7 +428,7 @@ a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quick enquiry on call or WhatsApp</li>
           </ul>
           
-        </article>
+        <span class="card-more">Learn more &rarr;</span></article></a>
       </div>
     </div>
   </section>
