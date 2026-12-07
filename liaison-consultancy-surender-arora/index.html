@@ -1,501 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Liaison Consultancy Services — real estate consultancy in Connaught Place, New Delhi. Led by Surender Arora. Help with buying, selling and renting property. Call +91 99103 63339." />
-<title>Liaison Consultancy Services — Surender Arora | Connaught Place, New Delhi</title>
-<link rel="icon" href="data:," />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  "name": "Liaison Consultancy Services",
-  "telephone": "+91 99103 63339",
-  "founder": { "@type": "Person", "name": "Surender Arora" },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "419, Antriksh Bhawan, 22 Kasturba Gandhi Marg, Connaught Place",
-    "addressLocality": "New Delhi",
-    "addressCountry": "IN"
-  }
-}
-</script>
-<style>
-  :root{
-    --bg:#ffffff;
-    --surface:#f6f6f3;
-    --surface-2:#eef1f4;
-    --ink:#152238;
-    --ink-2:#3d4a61;
-    --muted:#657186;
-    --line:#e3e5e0;
-    --navy:#142a4a;
-    --navy-deep:#0f2038;
-    --brass:#a8853f;
-    --brass-soft:#f3ecdc;
-    --wa:#1da851;
-    --wa-dark:#14803d;
-    --radius:14px;
-    --shadow:0 18px 40px rgba(20,34,56,.10);
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#0d1521;
-      --surface:#131e30;
-      --surface-2:#182639;
-      --ink:#eef1f6;
-      --ink-2:#c6cfdd;
-      --muted:#97a3b6;
-      --line:#24344c;
-      --navy:#1c3557;
-      --navy-deep:#0a1424;
-      --brass:#d3af6a;
-      --brass-soft:#2a2416;
-      --shadow:0 18px 40px rgba(0,0,0,.35);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:"Public Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0;font-weight:600;letter-spacing:-.01em}
-  p{margin:0}
-  a{color:inherit}
-  img{max-width:100%;display:block}
-  .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
-  @media(max-width:560px){.wrap{width:calc(100% - 32px)}}
-
-  /* Header */
-  header{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
-  .brand-mark{width:42px;height:42px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"Source Serif 4",serif;font-weight:700;font-size:18px;letter-spacing:.02em;flex:none}
-  @media(prefers-color-scheme:dark){.brand-mark{background:#2a4a73}}
-  .brand-text{line-height:1.25}
-  .brand-text strong{display:block;font-size:15.5px;font-weight:700}
-  .brand-text span{font-size:12.5px;color:var(--muted)}
-  .nav-links{display:flex;align-items:center;gap:6px}
-  .nav-links a.navlink{text-decoration:none;font-size:14px;font-weight:600;color:var(--ink-2);padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
-  .nav-links a.navlink:hover{background:var(--surface)}
-  @media(max-width:760px){.nav-links a.navlink{display:none}}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:700;font-size:15px;padding:13px 20px;border-radius:10px;min-height:50px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease, background .15s ease}
-  .btn:active{transform:scale(.98)}
-  .btn svg{width:19px;height:19px;flex:none}
-  .btn-call{background:var(--navy);color:#fff}
-  .btn-call:hover{background:var(--navy-deep)}
-  .btn-wa{background:var(--wa);color:#fff}
-  .btn-wa:hover{background:var(--wa-dark)}
-  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-  .btn-ghost:hover{background:var(--surface)}
-  .btn-sm{padding:10px 16px;min-height:44px;font-size:14px}
-
-  /* Hero */
-  .hero{padding:52px 0 0}
-  @media(max-width:760px){.hero{padding:32px 0 0}}
-  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:18px}
-  .eyebrow::before{content:"";width:26px;height:2px;background:var(--brass);display:inline-block}
-  .hero h1{font-size:clamp(38px,5.4vw,58px);font-weight:600}
-  .hero h1 em{font-style:normal;color:var(--navy);border-bottom:3px solid var(--brass)}
-  @media(prefers-color-scheme:dark){.hero h1 em{color:#9fc0e8}}
-  .hero-lead{margin-top:18px;font-size:17.5px;color:var(--ink-2);max-width:34em}
-  .hero-lead strong{color:var(--ink)}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-  .hero-note{margin-top:16px;font-size:13.5px;color:var(--muted)}
-  .hero-media{position:relative}
-  .hero-media figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
-  .hero-media img{width:100%;height:420px;object-fit:cover}
-  @media(max-width:900px){.hero-media img{height:280px}}
-  .hero-card{position:absolute;left:16px;right:16px;bottom:16px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;box-shadow:var(--shadow)}
-  .hero-card svg{width:20px;height:20px;color:var(--brass);flex:none;margin-top:2px}
-  .hero-card strong{display:block;font-size:14px}
-  .hero-card span{font-size:13.5px;color:var(--muted);line-height:1.45;display:block}
-
-  /* Info strip */
-  .strip{margin-top:48px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
-  .strip-grid{display:grid;grid-template-columns:repeat(3,1fr);}
-  @media(max-width:760px){.strip-grid{grid-template-columns:1fr}}
-  .strip-item{padding:20px 22px;display:flex;gap:14px;align-items:flex-start}
-  .strip-item + .strip-item{border-left:1px solid var(--line)}
-  @media(max-width:760px){.strip-item + .strip-item{border-left:0;border-top:1px solid var(--line)}}
-  .strip-item svg{width:21px;height:21px;color:var(--brass);flex:none;margin-top:3px}
-  .strip-item small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
-  .strip-item strong{font-size:15.5px;line-height:1.45;display:block}
-  .strip-item a{text-decoration:none}
-  .strip-item a:hover{text-decoration:underline}
-
-  /* Sections */
-  section{padding:68px 0}
-  @media(max-width:760px){section{padding:48px 0}}
-  .sec-head{max-width:640px;margin-bottom:34px}
-  .sec-head h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:10px}
-  .sec-head p{color:var(--ink-2);font-size:16.5px}
-  .alt{background:var(--surface)}
-
-  /* About */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-  @media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:26px}}
-  .about-grid h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:14px}
-  .about-grid p{color:var(--ink-2);font-size:16.5px;margin-bottom:14px}
-  .person{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--bg)}
-  .person-top{display:flex;align-items:center;gap:16px;margin-bottom:16px}
-  .avatar{width:58px;height:58px;border-radius:50%;background:var(--brass-soft);color:var(--brass);display:grid;place-items:center;font-family:"Source Serif 4",serif;font-size:22px;font-weight:700;flex:none;border:1px solid var(--line)}
-  .person-top strong{display:block;font-size:18px}
-  .person-top span{font-size:13.5px;color:var(--muted)}
-  .person p{font-size:15.5px;color:var(--ink-2);margin-bottom:18px}
-  .person .btn{width:100%}
-
-  /* Services */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  @media(max-width:860px){.cards{grid-template-columns:1fr}}
-  .card{border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;background:var(--bg);display:flex;flex-direction:column}
-  .card .num{font-family:"Source Serif 4",serif;font-size:15px;font-weight:700;color:var(--brass);letter-spacing:.08em}
-  .card .icon{width:48px;height:48px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;margin:16px 0 18px}
-  .card .icon svg{width:24px;height:24px;color:var(--navy)}
-  @media(prefers-color-scheme:dark){.card .icon svg{color:#9fc0e8}}
-  .card h3{font-size:22px;margin-bottom:10px}
-  .card p{color:var(--ink-2);font-size:15.5px;flex:1}
-  .card ul{list-style:none;margin:18px 0 22px;padding:0}
-  .card li{font-size:14.5px;color:var(--ink-2);padding:7px 0 7px 26px;position:relative;border-top:1px solid var(--line)}
-  .card li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--brass)}
-  .card .btn{margin-top:auto}
-
-  /* Process */
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:520px){.steps{grid-template-columns:1fr}}
-  .step{padding:22px;border-radius:var(--radius);background:var(--bg);border:1px solid var(--line)}
-  .step b{font-family:"Source Serif 4",serif;font-size:30px;color:var(--brass);display:block;line-height:1;margin-bottom:12px}
-  .step h3{font-size:17px;font-family:"Public Sans",sans-serif;font-weight:700;margin-bottom:7px}
-  .step p{font-size:14.5px;color:var(--ink-2)}
-
-  /* Location + enquiry */
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
-  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
-  .panel{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:var(--bg)}
-  .panel h3{font-size:23px;margin-bottom:14px}
-  .panel p{color:var(--ink-2);font-size:15.5px}
-  .addr{margin:18px 0;padding:18px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
-  .addr strong{display:block;font-size:15.5px;margin-bottom:4px}
-  .addr span{font-size:15px;color:var(--ink-2);line-height:1.55;display:block}
-  .panel-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-  form{display:grid;gap:14px;margin-top:6px}
-  label{font-size:13.5px;font-weight:700;display:block;margin-bottom:6px}
-  input,select,textarea{width:100%;font:inherit;font-size:15.5px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:50px}
-  textarea{min-height:96px;resize:vertical}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);outline-offset:1px;border-color:transparent}
-  .form-note{font-size:13px;color:var(--muted)}
-
-  /* Final CTA */
-  .cta{background:var(--navy-deep);color:#eef2f8;border-radius:20px;padding:44px 36px;text-align:center}
-  @media(max-width:560px){.cta{padding:34px 22px}}
-  .cta h2{color:#fff;font-size:clamp(27px,4vw,38px);margin-bottom:12px}
-  .cta p{color:#c3cede;max-width:36em;margin:0 auto 26px;font-size:16.5px}
-  .cta .hero-cta{justify-content:center;margin-top:0}
-  .cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.35)}
-  .cta .btn-ghost:hover{background:rgba(255,255,255,.08)}
-
-  footer{border-top:1px solid var(--line);padding:30px 0 96px;background:var(--surface)}
-  @media(min-width:861px){footer{padding-bottom:30px}}
-  .foot{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:flex-start}
-  .foot strong{font-size:15px;display:block}
-  .foot p,.foot a{font-size:14px;color:var(--muted)}
-  .foot a{text-decoration:none}
-  .foot a:hover{text-decoration:underline}
-
-  /* Mobile sticky bar */
-  .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
-  .stickybar .btn{flex:1}
-  @media(max-width:860px){.stickybar{display:flex}}
-</style>
-<style>
-/* --- logo + header icons (added 2026-12-05) --- */
-a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
-.rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
-.rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
-.rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-.rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-@media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
-.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
-.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
-.hdr-call{background:#2a4a73!important}
-.hdr-wa{background:#25d366!important}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#2a4a73 0%,#1e3552 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#2a4a73}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#122133 0%,#2a4a73 58%,#2a4a73 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#2a4a73;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#2a4a73}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style></head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liaison Consultancy Services — Homes in Delhi NCR, New Delhi</title>
+<meta name="description" content="Liaison Consultancy Services, Delhi NCR, New Delhi. New Delhi homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
 
 <header>
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Liaison Consultancy Services — home"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Liaison Consultancy Services logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919910363339" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919910363339?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20a%20property." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-    <nav class="nav-links" aria-label="Main">
-      <a class="navlink" href="#about">About</a>
-      <a class="navlink" href="#services">Services</a>
-      <a class="navlink" href="#contact">Contact</a>
-      
-    <a href="#insights">Insights</a></nav>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Liaison Consultancy Services logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919910363339" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
   </div>
 </header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Property advice you can speak to directly.</h1><p class="hero-lede">Liaison Consultancy Services helps you buy, sell and rent property with clear, personal guidance — from your first enquiry to the final paperwork. Speak directly with Surender Arora at our Connaught Place office.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap about-grid">
-      <div>
-        <h2>About Liaison Consultancy Services</h2>
-        <p>Liaison Consultancy Services is a real estate consultancy based in Connaught Place, in the heart of New Delhi. We work with buyers, sellers, landlords and tenants, and keep the process straightforward: understand what you need, discuss suitable options, and support you through the steps that follow.</p>
-        <p>Property decisions involve significant money and paperwork. Our role is to make each step clear — what to check, what to ask, and what comes next — so you can decide with confidence rather than guesswork.</p>
-        <p>Whether you are purchasing a home, selling a property you own, or looking for a place on rent, you deal with one person throughout. Call or message us to discuss your requirement.</p>
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Delhi NCR · New Delhi</span>
+    <h1>Property advice you can speak to directly.</h1>
+    <p class="lede">Bungalows, floors and apartments in New Delhi&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
       </div>
-      <aside class="person" aria-label="About Surender Arora">
-        <div class="person-top">
-          <span class="avatar" aria-hidden="true">SA</span>
-          <div>
-            <strong>Surender Arora</strong>
-            <span>Liaison Consultancy Services</span>
-          </div>
-        </div>
-        <p>Surender Arora is your point of contact at Liaison Consultancy Services. Reach out to him directly to discuss buying, selling or renting a property, and to arrange a meeting at the Connaught Place office.</p>
-        
-      </aside>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Buy, sell or rent — we can help</h2>
-        <p>Three clear services, handled personally. Tell us what you are looking for and we will discuss the options with you.</p>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Delhi NCR&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
       </div>
-      <div class="cards">
-        <a class="card-link" href="buy.html"><article class="card">
-          <span class="num">01 — BUY</span>
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 2-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78Zm0 0L19 3m-4 1 3 3"/></svg></span>
-          <h3>Buy a Property</h3>
-          <p>Looking to purchase a home or a commercial space? Share your requirement and budget range, and we will help you explore suitable options and understand the process before you commit.</p>
-          <ul>
-            <li>Discuss your requirement in detail</li>
-            <li>Guidance on options and viewings</li>
-            <li>Support through negotiation and paperwork</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
-        <a class="card-link" href="sell.html"><article class="card">
-          <span class="num">02 — SELL</span>
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2H2v10l9.3 9.3a1 1 0 0 0 1.4 0l8.6-8.6a1 1 0 0 0 0-1.4Z"/><circle cx="7" cy="7" r="1.5"/></svg></span>
-          <h3>Sell a Property</h3>
-          <p>If you own a property and are considering selling, talk to us first. We can discuss how to present it, how enquiries are handled, and what the sale process involves from start to finish.</p>
-          <ul>
-            <li>An honest first conversation about your property</li>
-            <li>Help handling buyer enquiries</li>
-            <li>Guidance through documentation and closure</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
-        <a class="card-link" href="rent.html"><article class="card">
-          <span class="num">03 — RENT</span>
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span>
-          <h3>Rent or Lease</h3>
-          <p>Searching for a property on rent, or looking for a tenant for yours? We help both sides connect and talk through the terms clearly, so the arrangement starts on the right footing.</p>
-          <ul>
-            <li>For tenants: tell us what you need</li>
-            <li>For owners: discuss letting your property</li>
-            <li>Clear discussion of terms before you proceed</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>How it works</h2>
-        <p>A simple, personal process — no call centres, no being passed around.</p>
-      </div>
-      <div class="steps">
-        <div class="step"><b>1</b><h3>Get in touch</h3><p>Call or send a WhatsApp message to +91 99103 63339 and tell us what you are looking for.</p></div>
-        <div class="step"><b>2</b><h3>Discuss your requirement</h3><p>Surender Arora will understand your needs, preferences and budget range in a direct conversation.</p></div>
-        <div class="step"><b>3</b><h3>Explore options</h3><p>We discuss suitable options with you and arrange the next steps, including viewings where relevant.</p></div>
-        <div class="step"><b>4</b><h3>Move forward with support</h3><p>We stay involved through negotiation and documentation, so you know what is happening at each stage.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Liaison Consultancy Services — written for buyers and sellers in Delhi NCR.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/property-registration-delhi.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
-<div class="blog-body"><h3>Property Registration in Delhi: Documents You Will Need</h3>
-<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/delhi-ncr-market-update.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
-<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
-<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/home-loan-basics.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
-<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
-<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
-<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0otUTFrX01QYTRKSnZ1ZzQ1aFdVV3BYMjIwSW90azJiOHM3a21DNHViVVhaWW8xaTl1VnVCSDZmazl2WF9pXzc5ZkVvYXRLMno4dnVoNGJZSndicGkwdGE2R2U5V1E3cHlKQ2J5bWQyUHp4N2hoZ1Nwdy1yV1hwUlE4dUNyMGNiZExkRHBabVY1Mms5QWhSR3FHSnVjcG1QU3ow?oc=5" target="_blank" rel="noopener"><span class="news-title">RBI Rate Hike: Home Loan EMIs Set to Rise as Repo Rate Hits 6%</span><span class="news-meta">The Realty Today &middot; 4 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE4wTU1wMWlfdFliUElESzJ1bEtZYmZUZHl0X2w0c09OUEF5WURRRkcxU0tCUXpyWFR6UnNvbHJzLTJHWUZFSm1BaGdRX0N6azdBWkdGV1dFX2R1TXFnSVJjUzluRDZaSnhzN1RMU0ZwWV8zRlhhVTdteGM1RTNLbUZfYzlzNGQyU0RIdXE4TTNra2pybHc?oc=5" target="_blank" rel="noopener"><span class="news-title">Finally, a property price index called &#x27;˜Residex&#x27;</span><span class="news-meta">Mumbai Mirror &middot; 3 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmQtaVJOcGViYXRoS1UyYjNrUE1mUTdVa2JjWU9zazY1UEJxdG9rLTh2YUJkSXhFWVltWlVtTTA0aHFSdzg5b2VQcVFnNGJFNmNDMUd5RHV3VzB0VEkzc2NqZGxESms4RUtCUzEzYk1PX0NGMjNVSE04blViZUxOZ1JBUG5QTGRfZGk0M1lqdHhwQk5qTXhvc21KUDg3NlhsUXVfMDVDWTZnckN4bXI1UU9rQXpmU3U0dUUxRXlJT05yY1dIN08zTmtB0gHSAUFVX3lxTE9abEtzN2pKU21ZVlpBM1FwU1RQcWNKNFBDQlVIak5uT3pMbzZ0X28zdmRFSklybjlxTnFzcnpUbXJRYzdiZDd5YXh2Undad2FzeGw2YzRPZGw5MjJHbTl6OVJFLWFGU0tIcXJMaTMwTXlta1EyeTg1NEpoTzk2UklpdlZ3NVpEU2kzMXctX1h0RG5uZkZqNDJhTU9jcm8yTzAyZm1QZENhenBKX0JIWDBOWDRBQVRYSDNhTVFsTzd5Tm10QWNZTUdoejd3c21md2tadw?oc=5" target="_blank" rel="noopener"><span class="news-title">Real Estate Prices In Delhi-NCR Rise 56% To Rs 1.45 Crore In H1 FY25, Says Anarock Research</span><span class="news-meta">NDTV Profit &middot; 30 Nov 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section id="contact" class="alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Visit us or send an enquiry</h2>
-        <p>Our office is in Connaught Place, New Delhi. Call ahead, or send your requirement on WhatsApp using the form — it opens WhatsApp with your message ready.</p>
-      </div>
-      <div class="contact-grid">
-        <div class="panel">
-          <h3>Office address</h3>
-          <p>Liaison Consultancy Services</p>
-          <div class="addr">
-            <strong>Surender Arora</strong>
-            <span>419, Antriksh Bhawan, 22 Kasturba Gandhi Marg,<br />Connaught Place, New Delhi</span>
-          </div>
-          <p>Phone: <span>+91 99103 63339</span></p>
-          <div class="panel-actions">
-            
-            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=419%2C%20Antriksh%20Bhawan%2C%2022%20Kasturba%20Gandhi%20Marg%2C%20Connaught%20Place%2C%20New%20Delhi" target="_blank" rel="noopener">Get Directions</a>
-          </div>
-        </div>
-        <div class="panel">
-          <h3>Send an enquiry</h3>
-          <form id="enquiryForm">
-            <div>
-              <label for="f-name">Your name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Sharma" required />
-            </div>
-            <div>
-              <label for="f-interest">I want to</label>
-              <select id="f-interest" name="interest">
-                <option>Buy a property</option>
-                <option>Sell a property</option>
-                <option>Rent a property</option>
-                <option>Let out my property</option>
-                <option>Discuss something else</option>
-              </select>
-            </div>
-            <div>
-              <label for="f-msg">Your requirement</label>
-              <textarea id="f-msg" name="message" placeholder="Briefly describe what you are looking for…"></textarea>
-            </div>
-            <button class="btn btn-wa" type="submit">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.25-1.47.49-.75.49-1.39.34-1.52-.15-.13-.3-.22-.6-.37ZM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88Zm8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41Z"/></svg>
-              Send via WhatsApp
-            </button>
-            <p class="form-note">This opens WhatsApp with your message pre-filled — nothing is stored on this website.</p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="cta">
-        <h2>Thinking about a property move?</h2>
-        <p>Start with a conversation. Call Surender Arora at Liaison Consultancy Services and discuss your requirement directly — buying, selling or renting.</p>
-        
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <strong>Liaison Consultancy Services</strong>
-      <p>Real estate consultancy — buy, sell &amp; rent</p>
-    </div>
-    <p>419, Antriksh Bhawan, 22 Kasturba Gandhi Marg,<br />Connaught Place, New Delhi</p>
-    <div>
-      <p>Surender Arora</p>
-      <span>+91 99103 63339</span>
     </div>
   </div>
-</footer>
+</section>
+
+<div class="trust">
+  <div class="trust-in">
+    <span><b>New Delhi</b> specialist</span>
+    <span><b>1 area</b> served</span>
+</div>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Delhi NCR" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Delhi NCR</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Delhi%20NCR%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Delhi NCR" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Delhi NCR</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Delhi%20NCR%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Delhi NCR" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Delhi NCR</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Delhi%20NCR%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Delhi NCR" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Delhi NCR</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Delhi%20NCR%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Delhi NCR" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Delhi NCR</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Delhi%20NCR%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Delhi NCR" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Delhi NCR</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Delhi%20NCR%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">New Delhi&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Delhi NCR</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in New Delhi.</p>
+    <div class="grid">
+      <a class="icard" href="blog/property-registration-delhi.html"><span class="cat">Legal Guide</span><h3>Property Registration in Delhi: Documents You Will Need</h3><p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/delhi-ncr-market-update.html"><span class="cat">Market Update</span><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3><p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/home-loan-basics.html"><span class="cat">Finance</span><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3><p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> 419, Antriksh Bhawan, 22 Kasturba Gandhi Marg, Connaught Place, New Delhi</p>
+        <p><b>Phone:</b> +91 99103 63339</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Liaison Consultancy Services</b> &middot; Delhi NCR, New Delhi &middot; +91 99103 63339</footer>
+
+<a class="fab" href="https://wa.me/919910363339?text=Hello%20Liaison%20Consultancy%20Services%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
 
 <script>
-  document.getElementById('enquiryForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = document.getElementById('f-name').value.trim();
-    var interest = document.getElementById('f-interest').value;
-    var msg = document.getElementById('f-msg').value.trim();
-    var lines = ['Hello, I am ' + name + '.', 'I want to: ' + interest + '.'];
-    if (msg) lines.push(msg);
-    lines.push('— Sent from the Liaison Consultancy Services website');
-    var url = 'https://wa.me/919910363339?text=' + encodeURIComponent(lines.join('\n'));
-    window.open(url, '_blank', 'noopener');
-  });
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Liaison Consultancy Services, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919910363339?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>

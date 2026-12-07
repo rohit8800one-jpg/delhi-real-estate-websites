@@ -1,510 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="data:," />
-    <title>Property Hub — Real Estate Agent in Rajouri Garden, Delhi | Buy, Sell &amp; Rent</title>
-    <meta name="description" content="Property Hub is a local real estate agent in Rajouri Garden, West Delhi. Buy, sell or rent flats, builder floors, houses and commercial property. Call +91 92138 24816." />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
-      "name": "Property Hub — Real Estate Agent Rajouri Garden",
-      "telephone": "+91 92138 24816",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "H-33, Sant Sujan Singh Marg, Back Lane, Near Sai Mandir, Rajouri Garden",
-        "addressLocality": "New Delhi",
-        "addressRegion": "Delhi",
-        "addressCountry": "IN"
-      },
-      "areaServed": ["Rajouri Garden", "Tagore Garden", "Subhash Nagar", "Tilak Nagar", "Janakpuri", "Ramesh Nagar", "Kirti Nagar", "West Delhi"]
-    }
-    </script>
-    <style>
-      :root {
-        --bg: #fbfaf7;
-        --surface: #ffffff;
-        --ink: #1c2420;
-        --ink-soft: #4c5751;
-        --line: #e3e0d8;
-        --accent: #17573c;
-        --accent-ink: #ffffff;
-        --accent-soft: #e8f1ec;
-        --wa: #1faa55;
-        --wa-dark: #128c4b;
-        --gold: #b98a2f;
-        --radius: 14px;
-        --shadow: 0 10px 30px rgba(28, 36, 32, 0.08);
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #121614;
-          --surface: #1b201d;
-          --ink: #eef1ee;
-          --ink-soft: #aeb8b2;
-          --line: #2c332f;
-          --accent: #4cc38a;
-          --accent-ink: #0e1a13;
-          --accent-soft: #1d2b23;
-          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-        }
-      }
-      * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-        line-height: 1.6;
-        font-size: 16.5px;
-      }
-      h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.2; margin: 0; }
-      p { margin: 0; }
-      a { color: var(--accent); }
-      img { display: block; max-width: 100%; }
-      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Hub — Real Estate Agent Rajouri Garden — Homes in Rajouri Garden, New Delhi</title>
+<meta name="description" content="Property Hub — Real Estate Agent Rajouri Garden, Rajouri Garden, New Delhi. New Delhi homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-      /* Header */
-      header {
-        position: sticky; top: 0; z-index: 40;
-        background: color-mix(in srgb, var(--bg) 92%, transparent);
-        backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--line);
-      }
-      .header-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
-      .brand { display: flex; flex-direction: column; line-height: 1.25; }
-      .brand strong { font-family: Georgia, serif; font-size: 1.15rem; letter-spacing: 0.01em; }
-      .brand span { font-size: 0.8rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.12em; }
-      .header-actions { display: flex; gap: 8px; }
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Property Hub — Real Estate Agent Rajouri Garden logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919213824816" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
 
-      /* Buttons */
-      .btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-        min-height: 48px; padding: 10px 20px; border-radius: 999px;
-        font-weight: 600; font-size: 0.98rem; text-decoration: none; border: 1px solid transparent;
-        cursor: pointer; transition: transform 0.15s ease, background 0.15s ease;
-      }
-      .btn:active { transform: scale(0.98); }
-      .btn-call { background: var(--accent); color: var(--accent-ink); }
-      .btn-wa { background: var(--wa); color: #fff; }
-      @media (prefers-color-scheme: dark) { .btn-wa { background: var(--wa-dark); } }
-      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-      .btn svg { width: 19px; height: 19px; flex: none; }
-      .btn-small { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
-
-      /* Hero */
-      .hero { padding: 44px 0 8px; }
-      .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 36px; align-items: center; }
-      .hero .locality {
-        display: inline-block; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.14em;
-        text-transform: uppercase; color: var(--accent); margin-bottom: 14px;
-      }
-      .hero h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); margin-bottom: 16px; }
-      .hero h1 em { font-style: italic; color: var(--accent); }
-      .hero .lead { color: var(--ink-soft); font-size: 1.08rem; max-width: 34rem; margin-bottom: 26px; }
-      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
-      .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--ink-soft); font-size: 0.93rem; }
-      .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
-      .hero-meta svg { width: 16px; height: 16px; color: var(--accent); flex: none; }
-      .hero-photo { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
-      .hero-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3.4; }
-      .hero-photo figcaption { background: var(--surface); padding: 10px 16px; font-size: 0.85rem; color: var(--ink-soft); border-top: 1px solid var(--line); }
-
-      /* Sections */
-      section { padding: 52px 0 8px; }
-      .sec-head { max-width: 40rem; margin-bottom: 28px; }
-      .sec-head h2 { font-size: clamp(1.55rem, 3vw, 2.1rem); margin-bottom: 10px; }
-      .sec-head p { color: var(--ink-soft); }
-
-      /* About */
-      .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start; }
-      .about-grid img { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-      .about-copy p + p { margin-top: 14px; }
-      .about-copy p { color: var(--ink-soft); }
-      .about-copy p strong { color: var(--ink); }
-      .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
-      .fact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
-      .fact b { display: block; font-family: Georgia, serif; font-size: 1.05rem; margin-bottom: 4px; }
-      .fact span { font-size: 0.87rem; color: var(--ink-soft); }
-
-      /* Services */
-      .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-      .service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
-      .service .num { font-family: Georgia, serif; font-style: italic; color: var(--gold); font-size: 1rem; }
-      .service h3 { font-size: 1.3rem; margin: 8px 0 10px; }
-      .service p { color: var(--ink-soft); font-size: 0.97rem; margin-bottom: 16px; }
-      .service ul { margin: 0 0 20px; padding: 0; list-style: none; }
-      .service li { padding: 6px 0 6px 24px; position: relative; font-size: 0.95rem; color: var(--ink-soft); border-top: 1px dashed var(--line); }
-      .service li::before { content: ""; position: absolute; left: 2px; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-      .service .btn { width: 100%; }
-
-      /* Areas */
-      .areas { display: flex; flex-wrap: wrap; gap: 10px; }
-      .areas span {
-        background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
-        padding: 9px 18px; font-size: 0.95rem; font-weight: 500;
-      }
-      .areas span.primary { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 700; }
-
-      /* Steps */
-      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: step; }
-      .step { padding: 4px 2px; }
-      .step .n {
-        width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--accent);
-        color: var(--accent); display: flex; align-items: center; justify-content: center;
-        font-family: Georgia, serif; font-weight: 700; margin-bottom: 12px;
-      }
-      .step h3 { font-size: 1.12rem; margin-bottom: 6px; }
-      .step p { color: var(--ink-soft); font-size: 0.96rem; }
-
-      /* Contact */
-      .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 22px; align-items: start; }
-      .contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
-      .contact-card h3 { font-size: 1.2rem; margin-bottom: 16px; }
-      .contact-row { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
-      .contact-row:first-of-type { border-top: none; padding-top: 0; }
-      .contact-row svg { width: 20px; height: 20px; color: var(--accent); flex: none; margin-top: 3px; }
-      .contact-row b { display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-soft); margin-bottom: 2px; }
-      .contact-row a { font-weight: 600; text-decoration: none; font-size: 1.05rem; }
-      .contact-row p { color: var(--ink); }
-      .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-      form label { display: block; font-size: 0.9rem; font-weight: 600; margin: 14px 0 6px; }
-      form label:first-child { margin-top: 0; }
-      form input, form select, form textarea {
-        width: 100%; min-height: 48px; padding: 11px 13px; border-radius: 10px;
-        border: 1px solid var(--line); background: var(--bg); color: var(--ink);
-        font: inherit; font-size: 1rem;
-      }
-      form textarea { min-height: 92px; resize: vertical; }
-      form .btn { width: 100%; margin-top: 18px; }
-      .form-note { font-size: 0.85rem; color: var(--ink-soft); margin-top: 10px; text-align: center; }
-
-      footer { margin-top: 60px; border-top: 1px solid var(--line); padding: 26px 0 96px; }
-      footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: var(--ink-soft); font-size: 0.9rem; }
-
-      /* Sticky mobile action bar */
-      .mobile-bar {
-        display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-        background: var(--surface); border-top: 1px solid var(--line);
-        padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); gap: 10px;
-      }
-      .mobile-bar .btn { flex: 1; }
-
-      @media (max-width: 820px) {
-        .hero { padding-top: 28px; }
-        .hero-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
-        .services, .steps { grid-template-columns: 1fr; }
-        .facts { grid-template-columns: 1fr; }
-        .hero-photo img { aspect-ratio: 16 / 10; }
-        .mobile-bar { display: flex; }
-        .header-actions .btn-ghost { display: none; }
-        section { padding-top: 42px; }
-      }
-    </style>
-  <style>
-/* --- logo + header icons (added 2026-12-05) --- */
-a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
-.rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
-.rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
-.rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-.rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-@media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
-.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
-.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
-.hdr-call{background:#17573c!important}
-.hdr-wa{background:#25d366!important}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#17573c 0%,#103e2b 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#17573c}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0a271b 0%,#17573c 58%,#17573c 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#17573c;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#17573c}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style></head>
-  <body>
-    <header>
-      <div class="wrap header-in">
-        <div class="brand"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Property Hub logo"></div><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919213824816" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919213824816?text=Hello%2C%20I%20am%20interested%20in%20a%20property%20in%20Rajouri%20Garden.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-        <div class="header-actions">
-          <a class="btn btn-ghost btn-small" href="#contact">Enquire</a>
-          
-        </div>
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Rajouri Garden · New Delhi</span>
+    <h1>Buy, sell or rent property in Rajouri Garden — with a local expert.</h1>
+    <p class="lede">Bungalows, floors and apartments in New Delhi&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
       </div>
-    </header>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Rajouri Garden&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <main>
-      <!-- HERO -->
-      <div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Buy, sell or rent property in Rajouri Garden — with a local expert.</h1><p class="hero-lede">Property Hub is your neighbourhood real estate agent in Rajouri Garden, West Delhi. From builder floors and flats to shops and offices, we help you find the right property — or the right buyer — without the runaround.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>New Delhi</b> specialist</span>
+    <span><b>1 area</b> served</span>
+</div>
+</div>
 
-      <!-- ABOUT -->
-      <section id="about">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2>A Rajouri Garden agent, not a call centre</h2>
-          </div>
-          <div class="about-grid">
-            <div class="about-copy">
-              <p><strong>Property Hub</strong> is a locally based real estate practice in Rajouri Garden, West Delhi, located on Sant Sujan Singh Marg near Sai Mandir. We work street by street across the colony's blocks, so when you ask about a floor, a plot or a shop, you are speaking to someone who knows that lane, that market and that building.</p>
-              <p>We handle residential and commercial property — buying, selling and renting. Whether you are a family looking for a builder floor near the main market, a landlord who wants a reliable tenant, or a shopkeeper searching for commercial space on the main road, we shortlist options that genuinely fit and arrange visits at your convenience.</p>
-              <p>No inflated promises and no pressure. Tell us your requirement once, and we will come back with real, available options.</p>
-              <div class="facts">
-                <div class="fact"><b>Based in Rajouri Garden</b><span>Office on Sant Sujan Singh Marg, near Sai Mandir</span></div>
-                <div class="fact"><b>Residential &amp; Commercial</b><span>Flats, builder floors, houses, shops and offices</span></div>
-                <div class="fact"><b>Buy · Sell · Rent</b><span>One point of contact for all three</span></div>
-              </div>
-            </div>
-            <img src="data:image/jpeg;base64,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" alt="Residential buildings along a street in Rajouri Garden, West Delhi" />
-          </div>
-        </div>
-      </section>
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
 
-      <!-- SERVICES -->
-      <section id="services">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2>What we can do for you</h2>
-            <p>Three clear services, handled end to end — from the first call to the final paperwork visit.</p>
-          </div>
-          <div class="services">
-            <a class="card-link" href="buy.html"><article class="service">
-              <span class="num">— 01</span>
-              <h3>Buy a Property</h3>
-              <p>Tell us your budget and the block you prefer. We shortlist verified, available properties and line up visits.</p>
-              <ul>
-                <li>Builder floors &amp; flats in all blocks</li>
-                <li>Independent houses &amp; plots</li>
-                <li>Commercial shops &amp; office space</li>
-                <li>Site visits arranged on call</li>
-              </ul>
-              
-            <span class="card-more">Learn more &rarr;</span></article></a>
-            <a class="card-link" href="sell.html"><article class="service">
-              <span class="num">— 02</span>
-              <h3>Sell Your Property</h3>
-              <p>List with us and reach genuine buyers looking specifically in Rajouri Garden and nearby West Delhi colonies.</p>
-              <ul>
-                <li>Fair, locality-based price guidance</li>
-                <li>Buyers matched from our local network</li>
-                <li>Visits managed on your schedule</li>
-                <li>Support through negotiation &amp; closure</li>
-              </ul>
-              
-            <span class="card-more">Learn more &rarr;</span></article></a>
-            <a class="card-link" href="rent.html"><article class="service">
-              <span class="num">— 03</span>
-              <h3>Rent — Homes &amp; Shops</h3>
-              <p>For tenants, we find homes and commercial spaces that fit. For owners, we bring verified, reliable tenants.</p>
-              <ul>
-                <li>Family homes &amp; floors for rent</li>
-                <li>Shops in market &amp; main-road locations</li>
-                <li>Office space for small businesses</li>
-                <li>Quick move-in assistance</li>
-              </ul>
-              
-            <span class="card-more">Learn more &rarr;</span></article></a>
-          </div>
-        </div>
-      </section>
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Rajouri Garden" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Rajouri Garden</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Rajouri%20Garden%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Rajouri Garden" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Rajouri Garden</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Rajouri%20Garden%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Rajouri Garden" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Rajouri Garden</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Rajouri%20Garden%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Rajouri Garden" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Rajouri Garden</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Rajouri%20Garden%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Rajouri Garden" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Rajouri Garden</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Rajouri%20Garden%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Rajouri Garden" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Rajouri Garden</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Rajouri%20Garden%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
 
-      <!-- AREAS -->
-      <section id="areas">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2>Areas we cover</h2>
-            <p>Our home ground is Rajouri Garden. We also actively work across the neighbouring colonies of West Delhi.</p>
-          </div>
-          <div class="areas">
-            <span class="primary">Rajouri Garden</span>
-            <span>Tagore Garden</span>
-            <span>Subhash Nagar</span>
-            <span>Tilak Nagar</span>
-            <span>Janakpuri</span>
-            <span>Vishal Enclave</span>
-            <span>Ramesh Nagar</span>
-            <span>Kirti Nagar</span>
-            <span>Moti Nagar</span>
-            <span>Raja Garden</span>
-            <span>Bali Nagar</span>
-            <span>Shivaji Enclave</span>
-          </div>
-        </div>
-      </section>
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-      <!-- HOW IT WORKS -->
-      <section id="process">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2>How it works</h2>
-          </div>
-          <div class="steps">
-            <div class="step">
-              <div class="n">1</div>
-              <h3>Call or WhatsApp</h3>
-              <p>Share your requirement — buying, selling or renting, along with your budget and preferred location.</p>
-            </div>
-            <div class="step">
-              <div class="n">2</div>
-              <h3>Visit shortlisted properties</h3>
-              <p>We line up genuine, available options and accompany you on visits across Rajouri Garden and nearby areas.</p>
-            </div>
-            <div class="step">
-              <div class="n">3</div>
-              <h3>Close with confidence</h3>
-              <p>We support the negotiation and documentation steps so the deal closes smoothly for both sides.</p>
-            </div>
-          </div>
-        </div>
-      </section>
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">New Delhi&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Rajouri Garden</b></span>
+</div>
+  </div>
+</section>
 
-      <!-- CONTACT -->
-      
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Property Hub — written for buyers and sellers in Rajouri Garden.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Rajouri Garden? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Delhi NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Rajouri Garden: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0otUTFrX01QYTRKSnZ1ZzQ1aFdVV3BYMjIwSW90azJiOHM3a21DNHViVVhaWW8xaTl1VnVCSDZmazl2WF9pXzc5ZkVvYXRLMno4dnVoNGJZSndicGkwdGE2R2U5V1E3cHlKQ2J5bWQyUHp4N2hoZ1Nwdy1yV1hwUlE4dUNyMGNiZExkRHBabVY1Mms5QWhSR3FHSnVjcG1QU3ow?oc=5" target="_blank" rel="noopener"><span class="news-title">RBI Rate Hike: Home Loan EMIs Set to Rise as Repo Rate Hits 6%</span><span class="news-meta">The Realty Today &middot; 4 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE4wTU1wMWlfdFliUElESzJ1bEtZYmZUZHl0X2w0c09OUEF5WURRRkcxU0tCUXpyWFR6UnNvbHJzLTJHWUZFSm1BaGdRX0N6azdBWkdGV1dFX2R1TXFnSVJjUzluRDZaSnhzN1RMU0ZwWV8zRlhhVTdteGM1RTNLbUZfYzlzNGQyU0RIdXE4TTNra2pybHc?oc=5" target="_blank" rel="noopener"><span class="news-title">Finally, a property price index called &#x27;˜Residex&#x27;</span><span class="news-meta">Mumbai Mirror &middot; 3 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmQtaVJOcGViYXRoS1UyYjNrUE1mUTdVa2JjWU9zazY1UEJxdG9rLTh2YUJkSXhFWVltWlVtTTA0aHFSdzg5b2VQcVFnNGJFNmNDMUd5RHV3VzB0VEkzc2NqZGxESms4RUtCUzEzYk1PX0NGMjNVSE04blViZUxOZ1JBUG5QTGRfZGk0M1lqdHhwQk5qTXhvc21KUDg3NlhsUXVfMDVDWTZnckN4bXI1UU9rQXpmU3U0dUUxRXlJT05yY1dIN08zTmtB0gHSAUFVX3lxTE9abEtzN2pKU21ZVlpBM1FwU1RQcWNKNFBDQlVIak5uT3pMbzZ0X28zdmRFSklybjlxTnFzcnpUbXJRYzdiZDd5YXh2Undad2FzeGw2YzRPZGw5MjJHbTl6OVJFLWFGU0tIcXJMaTMwTXlta1EyeTg1NEpoTzk2UklpdlZ3NVpEU2kzMXctX1h0RG5uZkZqNDJhTU9jcm8yTzAyZm1QZENhenBKX0JIWDBOWDRBQVRYSDNhTVFsTzd5Tm10QWNZTUdoejd3c21md2tadw?oc=5" target="_blank" rel="noopener"><span class="news-title">Real Estate Prices In Delhi-NCR Rise 56% To Rs 1.45 Crore In H1 FY25, Says Anarock Research</span><span class="news-meta">NDTV Profit &middot; 30 Nov 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in New Delhi.</p>
+    <div class="grid">
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Rajouri Garden? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Delhi NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Rajouri Garden: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
 <section id="contact">
-        <div class="wrap">
-          <div class="sec-head">
-            <h2>Talk to us today</h2>
-            <p>One call is all it takes. Reach out on phone or WhatsApp, or send an enquiry and we will respond on WhatsApp.</p>
-          </div>
-          <div class="contact-grid">
-            <div class="contact-card">
-              <h3>Visit or call</h3>
-              <div class="contact-row">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-                <div>
-                  <b>Office Address</b>
-                  <p>H-33, Sant Sujan Singh Marg, Back Lane,<br />Near Sai Mandir, Rajouri Garden,<br />New Delhi</p>
-                </div>
-              </div>
-              <div class="contact-row">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
-                <div>
-                  <b>Phone &amp; WhatsApp</b>
-                  <span>+91 92138 24816</span>
-                </div>
-              </div>
-              <div class="contact-row">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z"/></svg>
-                <div>
-                  <b>Working Hours</b>
-                  <p>Open all days. Please call ahead to confirm today's hours and fix your visit time.</p>
-                </div>
-              </div>
-              <div class="contact-actions">
-                
-                
-                <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=H+33+Sant+Sujan+Singh+Marg+Rajouri+Garden+New+Delhi" target="_blank" rel="noopener">Get Directions</a>
-              </div>
-            </div>
-            <div class="contact-card">
-              <h3>Send an enquiry</h3>
-              <form id="enquiryForm">
-                <label for="f-name">Your name</label>
-                <input id="f-name" name="name" type="text" placeholder="e.g. Rahul Sharma" required />
-                <label for="f-interest">I want to</label>
-                <select id="f-interest" name="interest">
-                  <option value="Buy">Buy a property</option>
-                  <option value="Sell">Sell my property</option>
-                  <option value="Rent">Rent a property</option>
-                  <option value="List for rent">Give my property on rent</option>
-                </select>
-                <label for="f-msg">Your requirement</label>
-                <textarea id="f-msg" name="message" placeholder="e.g. 3BHK builder floor in Rajouri Garden, near the main market"></textarea>
-                <button class="btn btn-wa" type="submit">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.2L2.1 22l4.9-1.5A9.94 9.94 0 1 0 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .93.95-2.93-.2-.31a8.2 8.2 0 1 1 6.75 3.64zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.04-.38-1.98-1.22-.73-.66-1.23-1.47-1.37-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.46-.58 1.8-1.13.35-.56.35-1.03.25-1.13-.1-.1-.23-.16-.48-.28z"/></svg>
-                  Send via WhatsApp
-                </button>
-                <p class="form-note">Opens WhatsApp with your enquiry ready to send.</p>
-              </form>
-            </div>
-          </div>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
         </div>
-      </section>
-    </main>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> H-33, Sant Sujan Singh Marg, Back Lane, Near Sai Mandir, Rajouri Garden, New Delhi</p>
+        <p><b>Phone:</b> +91 92138 24816</p>
+</div>
+    </div>
+  </div>
+</section>
 
-    <footer>
-      <div class="wrap">
-        <span>© Property Hub — Real Estate Agent, Rajouri Garden, New Delhi</span>
-        <span>H-33, Sant Sujan Singh Marg, Near Sai Mandir · <span>+91 92138 24816</span></span>
-      </div>
-    </footer>
+<footer><b>Property Hub — Real Estate Agent Rajouri Garden</b> &middot; Rajouri Garden, New Delhi &middot; +91 92138 24816</footer>
 
-    <script>
-      document.getElementById('enquiryForm').addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('f-name').value.trim();
-        var interest = document.getElementById('f-interest').value;
-        var msg = document.getElementById('f-msg').value.trim();
-        var text = 'Hello, my name is ' + name + '. I want to ' + interest + ' a property in Rajouri Garden.';
-        if (msg) text += ' Requirement: ' + msg;
-        window.open('https://wa.me/919213824816?text=' + encodeURIComponent(text), '_blank');
-      });
-    </script>
-  </body>
+<a class="fab" href="https://wa.me/919213824816?text=Hello%20Property%20Hub%20%E2%80%94%20Real%20Estate%20Agent%20Rajouri%20Garden%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+<script>
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Property Hub — Real Estate Agent Rajouri Garden, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919213824816?text='+encodeURIComponent(t),'_blank');return false;}
+</script>
+</body>
 </html>

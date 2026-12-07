@@ -1,599 +1,182 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Bhagwatee Properties — real estate agent in Karol Bagh, Delhi. Buy, sell and rent residential and commercial property across Karol Bagh and Central Delhi. Call +91 98100 78268." />
-    <link rel="icon" href="data:," />
-    <title>Bhagwatee Properties — Real Estate Agent in Karol Bagh, Delhi</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
-      "name": "Bhagwatee Properties",
-      "telephone": "+91 98100 78268",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Shop No. 10205, Padam Singh Road",
-        "addressLocality": "Delhi",
-        "postalCode": "110005",
-        "addressCountry": "IN"
-      },
-      "geo": { "@type": "GeoCoordinates", "latitude": 28.64788137, "longitude": 77.19128029 },
-      "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "11:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "11:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "11:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "20:00" }
-      ]
-    }
-    </script>
-    <style>
-      :root {
-        --bg: #fbfaf7;
-        --surface: #ffffff;
-        --surface-2: #f2efe8;
-        --ink: #1d2925;
-        --ink-soft: #4c5a54;
-        --line: #e2ddd2;
-        --accent: #1e4d3b;
-        --accent-ink: #ffffff;
-        --accent-soft: #e6efe9;
-        --brass: #9a742f;
-        --wa: #1faa55;
-        --radius: 14px;
-        color-scheme: light;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #101613;
-          --surface: #182019;
-          --surface-2: #1e2822;
-          --ink: #ece9e1;
-          --ink-soft: #a9b4ac;
-          --line: #2c3831;
-          --accent: #8fc7ab;
-          --accent-ink: #0e241a;
-          --accent-soft: #1d2f27;
-          --brass: #d3ab63;
-          --wa: #2fbf71;
-          color-scheme: dark;
-        }
-      }
-      * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-        font-size: 16px;
-        line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-      }
-      h1, h2, h3 { font-family: "Newsreader", Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0; }
-      p { margin: 0; }
-      a { color: var(--accent); }
-      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]), textarea { min-height: 2.25rem; }
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhagwatee Properties — Homes in WEA Karol Bagh, Delhi</title>
+<meta name="description" content="Bhagwatee Properties, WEA Karol Bagh, Delhi. Delhi homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-      /* Header */
-      header {
-        position: sticky; top: 0; z-index: 20;
-        background: color-mix(in srgb, var(--bg) 88%, transparent);
-        backdrop-filter: blur(10px);
-        border-bottom: 1px solid var(--line);
-      }
-      .header-in { display: flex; align-items: center; gap: 16px; padding: 12px 0; }
-      .brand { display: flex; flex-direction: column; line-height: 1.2; margin-right: auto; text-decoration: none; color: var(--ink); min-height: 2.25rem; justify-content: center; }
-      .brand strong { font-family: "Newsreader", Georgia, serif; font-size: 1.3rem; font-weight: 700; letter-spacing: .01em; }
-      .brand span { font-size: .78rem; color: var(--ink-soft); letter-spacing: .08em; text-transform: uppercase; }
-      nav.main-nav { display: flex; gap: 4px; }
-      nav.main-nav a {
-        color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 500;
-        padding: 8px 12px; border-radius: 8px; display: inline-flex; align-items: center; min-height: 2.25rem;
-      }
-      nav.main-nav a:hover { background: var(--surface-2); }
-      .btn {
-        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-        font-weight: 600; font-size: .98rem; text-decoration: none; cursor: pointer;
-        border-radius: 10px; padding: 10px 20px; min-height: 2.75rem; border: 1px solid transparent;
-        transition: transform .12s ease, background .12s ease;
-      }
-      .btn:active { transform: scale(.98); }
-      .btn-call { background: var(--accent); color: var(--accent-ink); }
-      .btn-wa { background: var(--wa); color: #fff; }
-      @media (prefers-color-scheme: dark) { .btn-wa { color: #08130c; } }
-      .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-      .btn svg { width: 18px; height: 18px; flex: none; }
-      @media (max-width: 720px) { nav.main-nav { display: none; } .header-call span { display: none; } .header-call { padding: 10px 14px; } }
+<header>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Bhagwatee Properties logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919810078268" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
+  </div>
+</header>
 
-      /* Hero */
-      .hero { padding: 56px 0 48px; }
-      .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 44px; align-items: center; }
-      .hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; }
-      .hero h1 em { font-style: italic; color: var(--accent); }
-      .hero .lede { margin-top: 18px; font-size: 1.1rem; color: var(--ink-soft); max-width: 34rem; }
-      .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-      .hero-facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); font-size: .94rem; }
-      .hero-facts div { display: flex; flex-direction: column; }
-      .hero-facts dt { color: var(--ink-soft); font-size: .76rem; letter-spacing: .09em; text-transform: uppercase; font-weight: 600; }
-      .hero-facts dd { margin: 2px 0 0; font-weight: 600; }
-      .status-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--wa); margin-right: 6px; vertical-align: 1px; }
-      .status-dot.closed { background: #c0563f; }
-      figure.hero-img { margin: 0; }
-      figure.hero-img img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); display: block; }
-      figure.hero-img figcaption { margin-top: 8px; font-size: .85rem; color: var(--ink-soft); }
-      @media (max-width: 860px) { .hero { padding: 36px 0 32px; } .hero-grid { grid-template-columns: 1fr; gap: 28px; } }
-
-      /* Sections */
-      section.block { padding: 52px 0; border-top: 1px solid var(--line); }
-      .kicker { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 10px; }
-      .block h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 14px; }
-      .block .intro { color: var(--ink-soft); max-width: 44rem; }
-      .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-      @media (max-width: 860px) { .two-col { grid-template-columns: 1fr; gap: 26px; } }
-
-      .about-points { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 14px; }
-      .about-points li { display: flex; gap: 12px; align-items: flex-start; }
-      .about-points svg { width: 20px; height: 20px; flex: none; margin-top: 3px; color: var(--accent); }
-      .about-points strong { display: block; }
-      .about-points span { color: var(--ink-soft); font-size: .95rem; }
-
-      .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
-      @media (max-width: 860px) { .services { grid-template-columns: 1fr; } }
-      .service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
-      .service .num { font-family: "Newsreader", Georgia, serif; font-size: 1rem; color: var(--brass); font-weight: 700; }
-      .service h3 { font-size: 1.35rem; margin: 8px 0 10px; }
-      .service p { color: var(--ink-soft); font-size: .96rem; }
-      .service ul { margin: 14px 0 0; padding-left: 18px; color: var(--ink-soft); font-size: .94rem; display: grid; gap: 4px; }
-
-      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
-      @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
-      .step { padding: 4px 0 0; }
-      .step .step-n { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: .95rem; }
-      .step h3 { font-size: 1.15rem; margin: 12px 0 6px; }
-      .step p { color: var(--ink-soft); font-size: .95rem; }
-
-      .areas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-      .areas li { list-style: none; }
-      .areas ul { display: contents; }
-      .chip {
-        display: inline-flex; align-items: center; min-height: 2.25rem; padding: 6px 16px;
-        background: var(--surface); border: 1px solid var(--line); border-radius: 999px; font-weight: 500; font-size: .95rem;
-      }
-      .chip.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
-
-      table.hours { width: 100%; border-collapse: collapse; font-size: .98rem; }
-      table.hours th, table.hours td { text-align: left; padding: 10px 6px; border-bottom: 1px solid var(--line); }
-      table.hours tr.today th, table.hours tr.today td { font-weight: 700; color: var(--accent); }
-      table.hours tr:last-child th, table.hours tr:last-child td { border-bottom: none; }
-      .hours-note { margin-top: 12px; font-size: .9rem; color: var(--ink-soft); }
-
-      .contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; }
-      .contact-card h3 { font-size: 1.3rem; margin-bottom: 14px; }
-      .contact-rows { display: grid; gap: 14px; margin-bottom: 22px; }
-      .contact-rows div { display: flex; gap: 12px; align-items: flex-start; }
-      .contact-rows svg { width: 20px; height: 20px; flex: none; margin-top: 3px; color: var(--accent); }
-      .contact-rows .label { font-size: .76rem; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
-      .contact-rows .value { font-weight: 600; }
-      .contact-rows a.value { color: var(--ink); text-decoration: none; }
-      .contact-btns { display: flex; flex-wrap: wrap; gap: 10px; }
-
-      form.enquiry { display: grid; gap: 14px; }
-      form.enquiry label { display: grid; gap: 6px; font-weight: 600; font-size: .92rem; }
-      form.enquiry input, form.enquiry select, form.enquiry textarea {
-        font: inherit; font-weight: 400; color: var(--ink);
-        background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%;
-      }
-      form.enquiry textarea { min-height: 84px; resize: vertical; }
-      form.enquiry input:focus, form.enquiry select:focus, form.enquiry textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
-      .form-note { font-size: .88rem; color: var(--ink-soft); }
-
-      footer { border-top: 1px solid var(--line); padding: 34px 0 90px; }
-      .footer-in { display: flex; flex-wrap: wrap; gap: 14px 34px; justify-content: space-between; font-size: .92rem; color: var(--ink-soft); }
-      .footer-in strong { color: var(--ink); font-family: "Newsreader", Georgia, serif; font-size: 1.1rem; }
-      footer a { color: var(--ink-soft); }
-
-      .sticky-bar {
-        position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: none;
-        gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
-        background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px);
-        border-top: 1px solid var(--line);
-      }
-      .sticky-bar .btn { flex: 1; }
-      @media (max-width: 720px) { .sticky-bar { display: flex; } }
-      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
-    </style>
-  <style>
-/* --- logo + header icons (added 2026-12-05) --- */
-a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
-.rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
-.rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
-.rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-.rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-@media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
-.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
-.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
-.hdr-call{background:#1e4d3b!important}
-.hdr-wa{background:#25d366!important}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#1e4d3b 0%,#15372a 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#1e4d3b}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#0d221a 0%,#1e4d3b 58%,#1e4d3b 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#1e4d3b;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#1e4d3b}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style></head>
-  <body>
-    <header>
-      <div class="wrap header-in">
-        <a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Bhagwatee Properties logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919810078268" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%20am%20looking%20for%20a%20property.%20Please%20share%20details." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-        <nav class="main-nav" aria-label="Main">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#areas">Areas</a>
-          <a href="#hours">Hours</a>
-          <a href="#contact">Contact</a>
-        <a href="#insights">Insights</a></nav>
-        
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">WEA Karol Bagh · Delhi</span>
+    <h1>Buy, sell or rent property in Karol Bagh &amp; Central Delhi</h1>
+    <p class="lede">Bungalows, floors and apartments in Delhi&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
       </div>
-    </header>
-
-    <main id="top">
-      <!-- Hero -->
-      <div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Buy, sell or rent property in Karol Bagh &amp; Central Delhi</h1><p class="hero-lede">Bhagwatee Properties is a neighbourhood real estate office on Padam Singh Road, Karol Bagh. One call connects you directly with the team that will shortlist options, arrange visits and take your deal through to completion.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
-
-      <!-- About -->
-      <section class="block" id="about">
-        <div class="wrap two-col">
-          <div>
-            <p class="kicker">About Us</p>
-            <h2>A local office that knows these streets</h2>
-            <p class="intro">Bhagwatee Properties works out of Shop No. 10205 on Padam Singh Road, in the heart of Karol Bagh. Because the office sits inside the market it serves, the team hears about homes, floors and shops as they come up — often before they are listed anywhere online.</p>
-            <p class="intro" style="margin-top:12px;">Whether you are a family looking for a builder floor, a shopkeeper who needs commercial space near the market, or an owner who wants the right buyer or tenant, you deal with the office directly — no call centres, no middlemen in between.</p>
-          </div>
-          <ul class="about-points">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              <div><strong>Based in Karol Bagh</strong><span>A walk-in office on Padam Singh Road — visit us in person, six days a week.</span></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <div><strong>Buyers, sellers and tenants</strong><span>Residential and commercial requirements handled under one roof.</span></div>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>
-              <div><strong>Support through the paperwork</strong><span>Guidance on documentation and registration steps until the deal is closed.</span></div>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Services -->
-      <section class="block" id="services">
-        <div class="wrap">
-          <p class="kicker">What We Do</p>
-          <h2>Buy, sell and rent — handled end to end</h2>
-          <p class="intro">Tell us your requirement or the property you want to move, and the office takes it from there: shortlisting, visits, negotiation and closing.</p>
-          <div class="services">
-            <a class="card-link" href="buy.html"><article class="service">
-              <span class="num">01</span>
-              <h3>Buy a Property</h3>
-              <p>Looking for a home or an investment in Karol Bagh or Central Delhi? Share your budget and preferred location, and we will line up genuine options that fit.</p>
-              <ul>
-                <li>Builder floors &amp; apartments</li>
-                <li>Residential plots &amp; houses</li>
-                <li>Shops &amp; commercial spaces</li>
-                <li>Site visits arranged by the office</li>
-              </ul>
-            <span class="card-more">Learn more &rarr;</span></article></a>
-            <a class="card-link" href="sell.html"><article class="service">
-              <span class="num">02</span>
-              <h3>Sell Your Property</h3>
-              <p>Owners get a realistic read of what their property can achieve in today's market, plus access to the office's active buyer network in the area.</p>
-              <ul>
-                <li>Honest market assessment</li>
-                <li>Buyer shortlisting &amp; visits</li>
-                <li>Negotiation handled for you</li>
-                <li>Documentation &amp; closing support</li>
-              </ul>
-            <span class="card-more">Learn more &rarr;</span></article></a>
-            <a class="card-link" href="rent.html"><article class="service">
-              <span class="num">03</span>
-              <h3>Rent &amp; Lease</h3>
-              <p>From family homes to retail shops near the market, we match tenants and owners quickly — and help put a proper rent agreement in place.</p>
-              <ul>
-                <li>Homes for families &amp; professionals</li>
-                <li>Shops &amp; office spaces</li>
-                <li>Tenant screening support</li>
-                <li>Rent agreement assistance</li>
-              </ul>
-            <span class="card-more">Learn more &rarr;</span></article></a>
-          </div>
-
-          <div class="steps">
-            <div class="step">
-              <span class="step-n">1</span>
-              <h3>Tell us what you need</h3>
-              <p>Call or WhatsApp the office with your requirement — location, size and budget — or the property you want to sell or let out.</p>
-            </div>
-            <div class="step">
-              <span class="step-n">2</span>
-              <h3>Visit shortlisted options</h3>
-              <p>We line up properties that genuinely match and accompany you on visits, pointing out what to check in each one.</p>
-            </div>
-            <div class="step">
-              <span class="step-n">3</span>
-              <h3>Close with confidence</h3>
-              <p>We negotiate on your behalf and stay with you through the agreement, documentation and final handover.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Areas -->
-      <section class="block" id="areas">
-        <div class="wrap">
-          <p class="kicker">Areas We Serve</p>
-          <h2>Based in Karol Bagh, serving nearby areas</h2>
-          <p class="intro">Our office is on Padam Singh Road in Karol Bagh. The localities below are the neighbourhoods around the office that enquiries most often come from — call us to confirm what is available for your exact location.</p>
-          <div class="areas">
-            <ul>
-              <li><span class="chip primary">Karol Bagh</span></li>
-              <li><span class="chip">WEA Karol Bagh</span></li>
-              <li><span class="chip">Rajendra Nagar</span></li>
-              <li><span class="chip">Patel Nagar</span></li>
-              <li><span class="chip">Rajendra Place</span></li>
-              <li><span class="chip">Pusa Road</span></li>
-              <li><span class="chip">Prasad Nagar</span></li>
-              <li><span class="chip">Shadipur</span></li>
-              <li><span class="chip">Naraina</span></li>
-              <li><span class="chip">Connaught Place</span></li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Hours + Contact -->
-      <section class="block" id="hours">
-        <div class="wrap two-col">
-          <div>
-            <p class="kicker">Opening Hours</p>
-            <h2>When the office is open</h2>
-            <table class="hours" aria-label="Opening hours">
-              <tbody id="hoursBody">
-                <tr data-day="1"><th scope="row">Monday</th><td>Closed</td></tr>
-                <tr data-day="2"><th scope="row">Tuesday</th><td>11:00 AM – 8:00 PM</td></tr>
-                <tr data-day="3"><th scope="row">Wednesday</th><td>11:00 AM – 8:00 PM</td></tr>
-                <tr data-day="4"><th scope="row">Thursday</th><td>11:00 AM – 8:00 PM</td></tr>
-                <tr data-day="5"><th scope="row">Friday</th><td>11:00 AM – 8:00 PM</td></tr>
-                <tr data-day="6"><th scope="row">Saturday</th><td>11:00 AM – 8:00 PM</td></tr>
-                <tr data-day="0"><th scope="row">Sunday</th><td>11:00 AM – 8:00 PM</td></tr>
-              </tbody>
-            </table>
-            <p class="hours-note">Closed on Mondays. For property visits outside office hours, call ahead and we will do our best to arrange a time.</p>
-          </div>
-          <div id="contact">
-            <p class="kicker">Contact</p>
-            <h2>Talk to the office</h2>
-            <div class="contact-card">
-              <h3>Bhagwatee Properties</h3>
-              <div class="contact-rows">
-                <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                  <div>
-                    <div class="label">Office Address</div>
-                    <div class="value">Shop No. 10205, Padam Singh Road,<br />Karol Bagh, Delhi – 110005</div>
-                  </div>
-                </div>
-                <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                  <div>
-                    <div class="label">Phone &amp; WhatsApp</div>
-                    <span>+91 98100 78268</span>
-                  </div>
-                </div>
-                <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                  <div>
-                    <div class="label">Hours</div>
-                    <div class="value">Tue – Sun · 11:00 AM – 8:00 PM</div>
-                  </div>
-                </div>
-              </div>
-              <div class="contact-btns">
-                
-                
-                <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=28.64788137%2C77.19128029" target="_blank" rel="noopener">Get Directions</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Enquiry -->
-      
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Bhagwatee Properties — written for buyers and sellers in Karol Bagh.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/buying-first-home-area.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="A modern house exterior" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Buying Your First Home in Karol Bagh: A Simple Guide</h3>
-<p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p>
-<div class="blog-meta">5 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/selling-property-checklist.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="A house with a sold sign in front" loading="lazy" onerror="this.remove()"><span class="blog-chip">Selling Guide</span></div>
-<div class="blog-body"><h3>Selling a Property in Karol Bagh? A Practical Checklist</h3>
-<p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p>
-<div class="blog-meta">2 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/renting-vs-buying-delhi-ncr.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="A modern residential apartment complex" loading="lazy" onerror="this.remove()"><span class="blog-chip">Buying Guide</span></div>
-<div class="blog-body"><h3>Renting vs Buying in Delhi NCR: How to Decide</h3>
-<p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p>
-<div class="blog-meta">1 Dec 2026 &middot; 5 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0otUTFrX01QYTRKSnZ1ZzQ1aFdVV3BYMjIwSW90azJiOHM3a21DNHViVVhaWW8xaTl1VnVCSDZmazl2WF9pXzc5ZkVvYXRLMno4dnVoNGJZSndicGkwdGE2R2U5V1E3cHlKQ2J5bWQyUHp4N2hoZ1Nwdy1yV1hwUlE4dUNyMGNiZExkRHBabVY1Mms5QWhSR3FHSnVjcG1QU3ow?oc=5" target="_blank" rel="noopener"><span class="news-title">RBI Rate Hike: Home Loan EMIs Set to Rise as Repo Rate Hits 6%</span><span class="news-meta">The Realty Today &middot; 4 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE4wTU1wMWlfdFliUElESzJ1bEtZYmZUZHl0X2w0c09OUEF5WURRRkcxU0tCUXpyWFR6UnNvbHJzLTJHWUZFSm1BaGdRX0N6azdBWkdGV1dFX2R1TXFnSVJjUzluRDZaSnhzN1RMU0ZwWV8zRlhhVTdteGM1RTNLbUZfYzlzNGQyU0RIdXE4TTNra2pybHc?oc=5" target="_blank" rel="noopener"><span class="news-title">Finally, a property price index called &#x27;˜Residex&#x27;</span><span class="news-meta">Mumbai Mirror &middot; 3 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmQtaVJOcGViYXRoS1UyYjNrUE1mUTdVa2JjWU9zazY1UEJxdG9rLTh2YUJkSXhFWVltWlVtTTA0aHFSdzg5b2VQcVFnNGJFNmNDMUd5RHV3VzB0VEkzc2NqZGxESms4RUtCUzEzYk1PX0NGMjNVSE04blViZUxOZ1JBUG5QTGRfZGk0M1lqdHhwQk5qTXhvc21KUDg3NlhsUXVfMDVDWTZnckN4bXI1UU9rQXpmU3U0dUUxRXlJT05yY1dIN08zTmtB0gHSAUFVX3lxTE9abEtzN2pKU21ZVlpBM1FwU1RQcWNKNFBDQlVIak5uT3pMbzZ0X28zdmRFSklybjlxTnFzcnpUbXJRYzdiZDd5YXh2Undad2FzeGw2YzRPZGw5MjJHbTl6OVJFLWFGU0tIcXJMaTMwTXlta1EyeTg1NEpoTzk2UklpdlZ3NVpEU2kzMXctX1h0RG5uZkZqNDJhTU9jcm8yTzAyZm1QZENhenBKX0JIWDBOWDRBQVRYSDNhTVFsTzd5Tm10QWNZTUdoejd3c21md2tadw?oc=5" target="_blank" rel="noopener"><span class="news-title">Real Estate Prices In Delhi-NCR Rise 56% To Rs 1.45 Crore In H1 FY25, Says Anarock Research</span><span class="news-meta">NDTV Profit &middot; 30 Nov 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
-<section class="block" id="enquiry">
-        <div class="wrap two-col">
-          <div>
-            <p class="kicker">Send an Enquiry</p>
-            <h2>Tell us what you're looking for</h2>
-            <p class="intro">Fill in a few details and your enquiry opens directly in WhatsApp, addressed to the office — no forms lost in an inbox, and you get a reply on the same thread.</p>
-          </div>
-          <form class="enquiry" id="enquiryForm">
-            <label>
-              Your name
-              <input type="text" id="fName" name="name" autocomplete="name" placeholder="e.g. Rohit Sharma" />
-            </label>
-            <label>
-              I want to
-              <select id="fIntent" name="intent">
-                <option value="Buy a property">Buy a property</option>
-                <option value="Sell my property">Sell my property</option>
-                <option value="Rent a property">Rent a property</option>
-                <option value="Let out my property">Let out my property</option>
-              </select>
-            </label>
-            <label>
-              Preferred area
-              <input type="text" id="fArea" name="area" placeholder="e.g. Karol Bagh, Rajendra Nagar" />
-            </label>
-            <label>
-              Anything else we should know?
-              <textarea id="fNotes" name="notes" placeholder="Property type, size, budget range, timeline…"></textarea>
-            </label>
-            <button class="btn btn-wa" type="submit">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.028 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.888 11.888 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-              Send via WhatsApp
-            </button>
-            <p class="form-note">Prefer to talk first? Call the office on <span>+91 98100 78268</span>.</p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="wrap footer-in">
-        <div>
-          <strong>Bhagwatee Properties</strong><br />
-          Shop No. 10205, Padam Singh Road, Karol Bagh, Delhi – 110005
-        </div>
-        <div>
-          Phone: <span>+91 98100 78268</span><br />
-          Open Tue – Sun, 11:00 AM – 8:00 PM · Closed Mondays
-        </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; WEA Karol Bagh, Rajendra Nagar, Patel Nagar&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
       </div>
-    </footer>
+    </div>
+  </div>
+</section>
 
-    <script>
-      (function () {
-        // Opening hours (Asia/Kolkata): Sun & Tue–Sat 11:00–20:00, Monday closed.
-        var OPEN_DAYS = { 0: true, 1: false, 2: true, 3: true, 4: true, 5: true, 6: true };
-        var OPEN_MIN = 11 * 60, CLOSE_MIN = 20 * 60;
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Delhi</b> specialist</span>
+    <span><b>9 areas</b> served</span>
+</div>
+</div>
 
-        function istNow() {
-          try {
-            var parts = new Intl.DateTimeFormat("en-US", {
-              timeZone: "Asia/Kolkata", weekday: "short", hour: "numeric", minute: "numeric", hour12: false
-            }).formatToParts(new Date());
-            var map = {};
-            parts.forEach(function (p) { map[p.type] = p.value; });
-            var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-            var hour = parseInt(map.hour, 10) % 24;
-            return { day: dayMap[map.weekday], mins: hour * 60 + parseInt(map.minute, 10) };
-          } catch (e) {
-            var d = new Date();
-            return { day: d.getDay(), mins: d.getHours() * 60 + d.getMinutes() };
-          }
-        }
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
 
-        var now = istNow();
-        var isOpen = OPEN_DAYS[now.day] && now.mins >= OPEN_MIN && now.mins < CLOSE_MIN;
-        var dot = document.getElementById("statusDot");
-        var text = document.getElementById("statusText");
-        if (dot && text) {
-          if (isOpen) {
-            text.textContent = "Open now · until 8:00 PM";
-          } else {
-            dot.classList.add("closed");
-            if (!OPEN_DAYS[now.day]) text.textContent = "Closed today (Monday) · Opens Tue 11:00 AM";
-            else if (now.mins < OPEN_MIN) text.textContent = "Opens today at 11:00 AM";
-            else text.textContent = "Closed · Opens 11:00 AM";
-          }
-        }
-        var rows = document.querySelectorAll("#hoursBody tr");
-        rows.forEach(function (row) {
-          if (parseInt(row.getAttribute("data-day"), 10) === now.day) row.classList.add("today");
-        });
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="WEA Karol Bagh" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — WEA Karol Bagh</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20WEA%20Karol%20Bagh%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Rajendra Nagar" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Rajendra Nagar</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Rajendra%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Patel Nagar" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Patel Nagar</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Patel%20Nagar%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Rajendra Place" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Rajendra Place</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Rajendra%20Place%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Pusa Road" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Pusa Road</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Pusa%20Road%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Prasad Nagar" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Prasad Nagar</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Prasad%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
 
-        // Enquiry form -> WhatsApp
-        var form = document.getElementById("enquiryForm");
-        form.addEventListener("submit", function (ev) {
-          ev.preventDefault();
-          var name = document.getElementById("fName").value.trim();
-          var intent = document.getElementById("fIntent").value;
-          var area = document.getElementById("fArea").value.trim();
-          var notes = document.getElementById("fNotes").value.trim();
-          var lines = ["Hello Bhagwatee Properties,"];
-          lines.push("I want to: " + intent + ".");
-          if (area) lines.push("Preferred area: " + area + ".");
-          if (notes) lines.push(notes);
-          if (name) lines.push("— " + name);
-          var url = "https://wa.me/919810078268?text=" + encodeURIComponent(lines.join("\n"));
-          window.open(url, "_blank", "noopener");
-        });
-      })();
-    </script>
-  </body>
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
+      </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Delhi&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>WEA Karol Bagh</b></span>
+      <span class="chip"><b>Rajendra Nagar</b></span>
+      <span class="chip"><b>Patel Nagar</b></span>
+      <span class="chip"><b>Rajendra Place</b></span>
+      <span class="chip"><b>Pusa Road</b></span>
+      <span class="chip"><b>Prasad Nagar</b></span>
+      <span class="chip"><b>Shadipur</b></span>
+      <span class="chip"><b>Naraina</b></span>
+      <span class="chip"><b>Connaught Place</b></span>
+</div>
+  </div>
+</section>
+
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Delhi.</p>
+    <div class="grid">
+      <a class="icard" href="blog/buying-first-home-area.html"><span class="cat">Buying Guide</span><h3>Buying Your First Home in Karol Bagh: A Simple Guide</h3><p>A first home is a big decision. Here is a calm, step-by-step way to approach it — from budget to site visit to paperwork.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/selling-property-checklist.html"><span class="cat">Selling Guide</span><h3>Selling a Property in Karol Bagh? A Practical Checklist</h3><p>Selling well is mostly preparation: the right price, clean papers, and a home that shows well. Here is the checklist.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/renting-vs-buying-delhi-ncr.html"><span class="cat">Buying Guide</span><h3>Renting vs Buying in Delhi NCR: How to Decide</h3><p>There is no universal right answer. Here is how to think about renting versus buying for your own situation.</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
+        </div>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Office:</b> Shop No. 10205, Padam Singh Road, Delhi — 110005</p>
+        <p><b>Phone:</b> +91 98100 78268</p>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer><b>Bhagwatee Properties</b> &middot; WEA Karol Bagh, Delhi &middot; +91 98100 78268</footer>
+
+<a class="fab" href="https://wa.me/919810078268?text=Hello%20Bhagwatee%20Properties%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
+
+<script>
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Bhagwatee Properties, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919810078268?text='+encodeURIComponent(t),'_blank');return false;}
+</script>
+</body>
 </html>

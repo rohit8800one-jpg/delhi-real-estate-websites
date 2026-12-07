@@ -1,606 +1,173 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Delhi Property Dealer — buy, sell and rent property. Office at Furniture Block, 69/1, Wholesale Line, Kirti Nagar, Delhi. Call or WhatsApp +91 99991 00280." />
-<link rel="icon" href="data:," />
-<title>Delhi Property Dealer — Kirti Nagar, Delhi</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
-<style>
-  :root{
-    --bg:#ffffff;
-    --bg-soft:#f4f5f3;
-    --surface:#ffffff;
-    --ink:#17201c;
-    --ink-2:#4b5751;
-    --ink-3:#6d7a74;
-    --line:#dde2de;
-    --accent:#14532d;
-    --accent-ink:#ffffff;
-    --accent-soft:#e8f0ea;
-    --wa:#1f7a3d;
-    --wa-ink:#ffffff;
-    --nav-bg:rgba(255,255,255,.92);
-    --shadow:0 10px 30px rgba(23,32,28,.08);
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#101512;
-      --bg-soft:#171d19;
-      --surface:#171d19;
-      --ink:#eef2ef;
-      --ink-2:#b9c4bd;
-      --ink-3:#8d9a92;
-      --line:#2a332d;
-      --accent:#7bc492;
-      --accent-ink:#0e1a12;
-      --accent-soft:#1d2b21;
-      --wa:#2ea44f;
-      --wa-ink:#ffffff;
-      --nav-bg:rgba(16,21,18,.92);
-      --shadow:0 10px 30px rgba(0,0,0,.35);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-size:17px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit}
-  img,svg{display:block;max-width:100%}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  h1,h2,h3{font-family:"DM Serif Display", Georgia, serif;font-weight:400;line-height:1.12;margin:0;color:var(--ink)}
-  p{margin:0}
-
-  /* Header */
-  header{
-    position:sticky;top:0;z-index:40;
-    background:var(--nav-bg);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-  .brand{font-weight:700;font-size:1.02rem;letter-spacing:-.01em;text-decoration:none;line-height:1.25}
-  .brand span{display:block;font-weight:500;font-size:.78rem;color:var(--ink-3);letter-spacing:.02em}
-  .nav-links{display:none;gap:28px}
-  .nav-links a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--ink-2);padding:10px 2px}
-  .nav-links a:hover{color:var(--ink)}
-  .nav-call{
-    display:inline-flex;align-items:center;gap:8px;
-    background:var(--accent);color:var(--accent-ink);
-    text-decoration:none;font-weight:600;font-size:.95rem;
-    padding:10px 18px;border-radius:999px;min-height:44px;white-space:nowrap;
-  }
-  @media(min-width:760px){.nav-links{display:flex}}
-
-  /* Buttons */
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:9px;
-    text-decoration:none;font-weight:600;font-size:1rem;
-    padding:13px 24px;border-radius:10px;min-height:52px;
-    border:1px solid transparent;cursor:pointer;font-family:inherit;
-  }
-  .btn-call{background:var(--accent);color:var(--accent-ink)}
-  .btn-wa{background:var(--wa);color:var(--wa-ink)}
-  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-  .btn svg{width:19px;height:19px;flex:none}
-
-  /* Hero */
-  .hero{padding:56px 0 0;border-bottom:1px solid var(--line);overflow:hidden}
-  .hero-grid{display:grid;gap:36px}
-  @media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}}
-  .hero-eyebrow{
-    display:inline-flex;align-items:center;gap:8px;
-    font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);
-    margin-bottom:18px;
-  }
-  .hero-eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);display:inline-block}
-  .hero h1{font-size:clamp(2.5rem,6vw,4.1rem);letter-spacing:-.01em}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero-sub{margin-top:18px;font-size:1.13rem;color:var(--ink-2);max-width:34rem}
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-  .hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--ink-3);font-size:.95rem;padding-bottom:8px}
-  .hero-meta span{display:inline-flex;gap:7px;align-items:flex-start}
-  .hero-meta svg{width:17px;height:17px;margin-top:4px;flex:none}
-  .hero-art{
-    background:var(--bg-soft);
-    border:1px solid var(--line);
-    border-bottom:none;
-    border-radius:16px 16px 0 0;
-    padding:26px 26px 0;
-  }
-  .hero-art svg{width:100%;height:auto}
-  .hero-art figcaption{font-size:.88rem;color:var(--ink-3);padding:14px 2px 18px;border-top:1px solid var(--line);margin-top:0}
-
-  /* Strip */
-  .strip{background:var(--accent);color:var(--accent-ink)}
-  @media (prefers-color-scheme: dark){.strip{background:var(--accent-soft);color:var(--ink)}}
-  .strip-in{display:flex;flex-wrap:wrap;gap:6px 0;justify-content:space-between;padding:18px 0}
-  .strip-in div{flex:1 1 30%;text-align:center;font-weight:600;font-size:1rem;padding:6px 10px}
-  .strip-in small{display:block;font-weight:500;opacity:.75;font-size:.85rem;margin-top:2px}
-
-  section{padding:64px 0}
-  .section-head{max-width:44rem;margin-bottom:36px}
-  .section-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}
-  .section-head p{margin-top:12px;color:var(--ink-2);font-size:1.05rem}
-  .kicker{font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
-
-  /* About */
-  .about-grid{display:grid;gap:28px}
-  @media(min-width:860px){.about-grid{grid-template-columns:1.2fr .8fr;gap:48px}}
-  .about-copy p + p{margin-top:16px}
-  .about-copy{color:var(--ink-2);font-size:1.06rem}
-  .about-copy strong{color:var(--ink)}
-  .office-card{
-    background:var(--surface);border:1px solid var(--line);border-radius:14px;
-    padding:26px;box-shadow:var(--shadow);align-self:start;
-  }
-  .office-card h3{font-size:1.25rem;margin-bottom:14px}
-  .office-card dl{margin:0;display:grid;gap:16px}
-  .office-card dt{font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
-  .office-card dd{margin:3px 0 0;font-size:1rem;color:var(--ink)}
-  .office-card dd a{font-weight:600;text-decoration:none;color:var(--accent)}
-
-  /* Services */
-  .services{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .cards{display:grid;gap:18px}
-  @media(min-width:860px){.cards{grid-template-columns:repeat(3,1fr)}}
-  .card{
-    background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;
-    display:flex;flex-direction:column;gap:0;
-  }
-  .card .icon{
-    width:48px;height:48px;border-radius:12px;background:var(--accent-soft);
-    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
-  }
-  .card .icon svg{width:24px;height:24px;color:var(--accent)}
-  .card h3{font-size:1.4rem;margin-bottom:10px}
-  .card p{color:var(--ink-2);font-size:.99rem;flex:1}
-  .card ul{margin:16px 0 20px;padding:0;list-style:none;display:grid;gap:9px}
-  .card li{display:flex;gap:9px;font-size:.95rem;color:var(--ink-2)}
-  .card li svg{width:17px;height:17px;flex:none;margin-top:4px;color:var(--accent)}
-  .card .btn{align-self:flex-start;padding:11px 20px;min-height:46px;font-size:.95rem}
-
-  /* Steps */
-  .steps{display:grid;gap:18px}
-  @media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
-  .step{border-top:2px solid var(--accent);padding-top:18px}
-  .step .num{font-family:"DM Serif Display", Georgia, serif;font-size:1.7rem;color:var(--accent)}
-  .step h3{font-size:1.2rem;margin:8px 0 8px;font-family:"DM Sans",sans-serif;font-weight:700}
-  .step p{color:var(--ink-2);font-size:.99rem}
-
-  /* Location */
-  .location{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .loc-grid{display:grid;gap:28px;align-items:start}
-  @media(min-width:860px){.loc-grid{grid-template-columns:1fr 1fr;gap:48px}}
-  .address-big{font-family:"DM Serif Display", Georgia, serif;font-size:clamp(1.5rem,3vw,2rem);line-height:1.35;color:var(--ink)}
-  .loc-note{margin-top:14px;color:var(--ink-2)}
-  .loc-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-  .loc-panel{
-    background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:var(--shadow);
-  }
-  .loc-panel h3{font-size:1.2rem;margin-bottom:10px}
-  .loc-panel p{color:var(--ink-2);font-size:.99rem}
-  .loc-panel p + p{margin-top:10px}
-
-  /* Enquiry + contact */
-  .contact-grid{display:grid;gap:28px}
-  @media(min-width:900px){.contact-grid{grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}}
-  .phone-big{
-    font-family:"DM Serif Display", Georgia, serif;
-    font-size:clamp(1.9rem,4.5vw,2.7rem);line-height:1.15;margin:10px 0 6px;
-  }
-  .phone-big a{text-decoration:none}
-  .contact-left p{color:var(--ink-2)}
-  .contact-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-  form{
-    background:var(--surface);border:1px solid var(--line);border-radius:14px;
-    padding:26px;box-shadow:var(--shadow);display:grid;gap:16px;
-  }
-  form h3{font-size:1.3rem}
-  form p.form-note{color:var(--ink-3);font-size:.92rem;margin-top:-8px}
-  label{font-size:.92rem;font-weight:600;display:grid;gap:7px}
-  input,select,textarea{
-    font:inherit;font-size:1rem;color:var(--ink);
-    background:var(--bg);border:1px solid var(--line);border-radius:9px;
-    padding:12px 14px;min-height:48px;width:100%;
-  }
-  textarea{min-height:96px;resize:vertical}
-  input:focus,select,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
-  select:focus{outline:2px solid var(--accent);outline-offset:1px}
-  .radio-row{display:flex;gap:10px;flex-wrap:wrap}
-  .radio-row label{
-    display:inline-flex;align-items:center;gap:8px;
-    border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;font-weight:500;min-height:44px;
-  }
-  .radio-row input{width:auto;min-height:0;padding:0;accent-color:var(--accent)}
-
-  footer{border-top:1px solid var(--line);padding:34px 0 110px;background:var(--bg-soft)}
-  @media(min-width:760px){footer{padding-bottom:34px}}
-  .foot{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:flex-start}
-  .foot .fbrand{font-weight:700}
-  .foot p{color:var(--ink-3);font-size:.93rem;max-width:26rem}
-  .foot a{font-weight:600;text-decoration:none}
-
-  /* Sticky mobile bar */
-  .sticky-bar{
-    position:fixed;left:0;right:0;bottom:0;z-index:50;
-    display:grid;grid-template-columns:1fr 1fr;gap:1px;
-    background:var(--line);border-top:1px solid var(--line);
-    padding-bottom:env(safe-area-inset-bottom);
-  }
-  .sticky-bar a{
-    display:flex;align-items:center;justify-content:center;gap:8px;
-    min-height:56px;font-weight:700;text-decoration:none;font-size:1rem;
-  }
-  .sticky-bar .s-call{background:var(--accent);color:var(--accent-ink)}
-  .sticky-bar .s-wa{background:var(--wa);color:var(--wa-ink)}
-  .sticky-bar svg{width:19px;height:19px}
-  @media(min-width:760px){.sticky-bar{display:none}}
-</style>
-<style>
-/* --- logo + header icons (added 2026-12-05) --- */
-a.brand,a.logo,a.wordmark,div.brand,div.brand-name{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;text-decoration:none;min-width:0}
-.rlg-badge{flex:none!important;width:42px!important;height:42px!important;border-radius:12px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-weight:800!important;font-size:17px!important;letter-spacing:.02em!important;text-transform:none!important;font-family:inherit!important;box-shadow:0 2px 8px rgba(0,0,0,.20)}
-.rlg-word{display:inline-flex!important;flex-direction:column!important;line-height:1.15!important;min-width:0!important;text-align:left!important;letter-spacing:normal!important;text-transform:none!important}
-.rlg-name{font-weight:800!important;font-size:16px!important;letter-spacing:-.01em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-.rlg-sub{font-size:11px!important;letter-spacing:.03em!important;text-transform:none!important;color:inherit!important;font-family:inherit!important;opacity:.62;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;max-width:54vw!important}
-@media(max-width:520px){.rlg-badge{width:36px!important;height:36px!important;border-radius:10px!important;font-size:15px!important}.rlg-name{font-size:14px!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;max-width:100%!important}.rlg-word{max-width:100%!important}.rlg-sub{display:none!important}header>div,header .wrap{flex-wrap:wrap!important;row-gap:6px!important}}
-.hdr-icons{display:inline-flex!important;gap:6px!important;align-items:center!important;flex:none!important}
-.hdr-ic{width:30px!important;height:30px!important;border-radius:50%!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;text-decoration:none!important;flex:none!important;padding:0!important;box-sizing:border-box!important;font-size:0!important;line-height:0!important}
-.hdr-ic svg{width:16px!important;height:16px!important;display:block!important}
-.hdr-call{background:#14532d!important}
-.hdr-wa{background:#25d366!important}
-
-.blog-sec{padding:56px 0}
-.blog-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.6;font-weight:700}
-.blog-sec h2{font-size:30px;margin:8px 0 6px}
-.blog-sub{opacity:.75;margin:0 0 22px;max-width:640px}
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:760px){.blog-grid{grid-template-columns:1fr}}
-.blog-card{display:block;border:1px solid var(--line,#e5e7eb);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,#fff)}
-.blog-thumb{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,#14532d 0%,#0e3b20 100%)}
-.blog-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.blog-chip{position:absolute;left:12px;bottom:12px;display:inline-block;background:rgba(255,255,255,.94);color:#111827;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
-.blog-body{padding:16px 16px 18px}
-.blog-body h3{font-size:17px;line-height:1.35;margin:0 0 8px}
-.blog-body p{font-size:14px;line-height:1.55;opacity:.78;margin:0 0 12px}
-.blog-meta{font-size:12px;opacity:.6}
-.blog-more{font-size:13px;font-weight:700;color:#14532d}
-
-.news-block{margin-top:30px;border-top:1px solid var(--line,#e5e7eb);padding-top:22px}
-.news-head{font-size:15px;font-weight:800;margin:0 0 4px}
-.news-head span{font-weight:600;opacity:.55}
-.news-row{display:block;text-decoration:none;color:inherit;padding:12px 2px;border-bottom:1px solid var(--line,#e5e7eb)}
-.news-row:last-of-type{border-bottom:0}
-.news-title{display:block;font-size:15px;line-height:1.45;font-weight:600}
-.news-meta{display:block;font-size:12px;opacity:.6;margin-top:3px}
-.news-note{font-size:12px;opacity:.55;margin:10px 0 0}
-
-/* --- hero dark premium (variant A) --- */
-.hero.hero-a{position:relative;overflow:hidden;padding:64px 20px 132px;
- background:radial-gradient(560px 300px at 88% -10%,rgba(255,255,255,.20),transparent 60%),
- linear-gradient(160deg,#092514 0%,#14532d 58%,#14532d 100%);color:#fff}
-.hero.hero-a .hero-sky{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px}
-.hero.hero-a .hero-in{position:relative;max-width:680px;margin:0 auto;text-align:left}
-.hero.hero-a .hero-pill{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
- text-transform:uppercase;color:#fff;background:rgba(255,255,255,.14);
- border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px;margin:0 0 18px}
-.hero.hero-a h1{color:#fff;font-size:clamp(32px,8.5vw,46px);line-height:1.08;margin:0 0 14px}
-.hero.hero-a .hero-lede{color:rgba(255,255,255,.88);font-size:17px;line-height:1.55;margin:0 0 22px;max-width:56ch}
-.hero.hero-a .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.hero.hero-a .hero-chips a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;
- background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);
- padding:9px 14px;border-radius:999px}
-.hero.hero-a .hero-cta{display:inline-block;background:#fff;color:#14532d;font-weight:800;
- font-size:15px;text-decoration:none;padding:13px 22px;border-radius:12px}
-@media(max-width:480px){.hero.hero-a{padding:48px 18px 118px}}
-.card-link{display:block;text-decoration:none!important;color:inherit!important}
-.card-more{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#14532d}
-/* --- named logo image --- */
-.rlg-logo-img{height:44px;width:auto;max-width:240px;object-fit:contain;display:block}
-@media(max-width:480px){.rlg-logo-img{height:38px;max-width:200px}}</style></head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delhi Property Dealer — Homes in Kirti Nagar, Delhi</title>
+<meta name="description" content="Delhi Property Dealer, Kirti Nagar, Delhi. Delhi homes — bungalows, floors and apartments.">
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
 
 <header>
-  <div class="wrap nav">
-    <a class="brand" href="#top"><img class="rlg-logo-img" src="data:image/webp;base64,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" alt="Delhi Property Dealer logo"></a><span class="hdr-icons"><a class="hdr-ic hdr-call" href="tel:+919999100280" aria-label="Call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02z"/></svg></a><a class="hdr-ic hdr-wa" href="https://wa.me/919999100280" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></span>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#location">Location</a>
+  <div class="head-in">
+    <a class="brand" href="#top"><span class="site-logo" role="img" aria-label="Delhi Property Dealer logo"></span></a>
+    <nav>
+      <a href="#top">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#areas">Areas</a>
+      <a href="#insights">Insights</a>
       <a href="#contact">Contact</a>
-    <a href="#insights">Insights</a></nav>
-    
+    </nav>
+    <span class="hdr-icons">
+      <a class="hdr-ic hdr-call" href="tel:+919999100280" aria-label="Phone"></a>
+      <a class="hdr-ic hdr-wa" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+    </span>
   </div>
 </header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <div class="hero hero-a"><svg class="hero-sky" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#ffffff" opacity="0.10"><rect x="0" y="73" width="54" height="47"/><rect x="64" y="83" width="37" height="37"/><rect x="118" y="80" width="68" height="40"/><rect x="195" y="85" width="71" height="35"/><rect x="284" y="65" width="66" height="55"/><rect x="354" y="37" width="39" height="83"/><rect x="403" y="62" width="38" height="58"/><rect x="446" y="38" width="69" height="82"/><rect x="519" y="77" width="70" height="43"/><rect x="596" y="85" width="71" height="35"/><rect x="680" y="42" width="71" height="78"/><rect x="755" y="87" width="48" height="33"/><rect x="815" y="55" width="42" height="65"/><rect x="867" y="77" width="43" height="43"/><rect x="923" y="69" width="53" height="51"/><rect x="981" y="68" width="71" height="52"/><rect x="1061" y="84" width="40" height="36"/><rect x="1114" y="66" width="37" height="54"/><rect x="1162" y="38" width="68" height="82"/></svg><div class="hero-in"><h1>Buy, sell or rent a property — start with one call.</h1><p class="hero-lede">Delhi Property Dealer helps you with buying, selling and renting property. Tell us what you are looking for, and we will take it from there.</p><div class="hero-chips"><a href="#services">Buy a Property</a><a href="#services">Sell Your Property</a><a href="#services">Rent &amp; Lease</a></div><a class="hero-cta" href="#contact">Send an enquiry &rarr;</a></div></div>
-
-  <!-- STRIP -->
-  <div class="strip" aria-hidden="true">
-    <div class="wrap strip-in">
-      <div>Buy<small>Find a property that fits</small></div>
-      <div>Sell<small>Get your property seen</small></div>
-      <div>Rent<small>Homes and spaces on rent</small></div>
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" onerror="this.remove()">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <span class="pill">Kirti Nagar · Delhi</span>
+    <h1>Buy, sell or rent a property — start with one call.</h1>
+    <p class="lede">Bungalows, floors and apartments in Delhi&rsquo;s best neighbourhoods &mdash; handpicked, visited and verified before we show them to you.</p>
+    <div class="search">
+      <div class="togs">
+        <button type="button" class="tog on" data-mode="sale" onclick="setMode('sale')">Buy</button>
+        <button type="button" class="tog" data-mode="rent" onclick="setMode('rent')">Rent</button>
+      </div>
+      <div class="srow">
+        <input id="q" type="text" placeholder="Search an area &mdash; Kirti Nagar&hellip;" oninput="applyFilter()">
+        <button type="button" class="btn" onclick="goSearch()">Search</button>
+      </div>
     </div>
   </div>
+</section>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="wrap">
-      <div class="about-grid">
-        <div>
-          <p class="kicker">About Us</p>
-          <div class="section-head" style="margin-bottom:20px">
-            <h2>A property dealer based in Kirti Nagar, Delhi</h2>
-          </div>
-          <div class="about-copy">
-            <p><strong>Delhi Property Dealer</strong> is a property dealing office in Kirti Nagar, Delhi. We work with people who want to <strong>buy, sell or rent</strong> a property, and we keep the process simple: you share your requirement, and we discuss the options with you directly.</p>
-            <p>Whether you are looking for a property, putting your own property up for sale or rent, or simply want to understand what is available, call us or message us on WhatsApp. You can also visit us at our office in the Furniture Block, Kirti Nagar.</p>
-            <p>Every enquiry is handled personally — no forms lost in a system, no waiting for a callback from a call centre. You speak to the dealer directly.</p>
-          </div>
-        </div>
-        <aside class="office-card" aria-label="Office details">
-          <h3>Our Office</h3>
-          <dl>
-            <div>
-              <dt>Address</dt>
-              <dd>First Floor Office, Furniture Block, 69/1, Wholesale Line, Kirti Nagar, Delhi</dd>
-            </div>
-            <div>
-              <dt>Phone</dt>
-              <dd><span>+91 99991 00280</span></dd>
-            </div>
-            <div>
-              <dt>WhatsApp</dt>
-              <dd></dd>
-            </div>
-            <div>
-              <dt>Services</dt>
-              <dd>Buying · Selling · Renting</dd>
-            </div>
-          </dl>
-        </aside>
+<div class="trust">
+  <div class="trust-in">
+    <span><b>Delhi</b> specialist</span>
+    <span><b>1 area</b> served</span>
+</div>
+</div>
+
+<div class="bsr"><a href="buy.html">Buy a Property</a><a href="sell.html">Sell Your Property</a><a href="rent.html">Rent &amp; Lease</a></div>
+
+<section id="listings">
+  <div class="wrap">
+    <h2>Featured Listings</h2>
+    <p class="sub">Demo listings shown to preview the design &mdash; your real properties will replace these after you share them.</p>
+    <div class="grid">
+      <article class="lcard" data-type="sale" data-area="Kirti Nagar" onclick="location.href='listings/l1.html'">
+        <a class="thumb" href="listings/l1.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mid-century_modern_house_in_Palm_Springs.jpg/1280px-Mid-century_modern_house_in_Palm_Springs.jpg" alt="Sample photo: modern house exterior" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l1.html">3 BHK Independent House — Kirti Nagar</a></h3><p class="specs">3 beds · 3 baths · 240 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20House%20in%20Kirti%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Kirti Nagar" onclick="location.href='listings/l2.html'">
+        <a class="thumb" href="listings/l2.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/This_house_is_sold%21.jpg/1280px-This_house_is_sold%21.jpg" alt="Sample photo: house with sold sign" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l2.html">4 BHK Bungalow — Kirti Nagar</a></h3><p class="specs">4 beds · 4 baths · 400 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%204%20BHK%20Bungalow%20in%20Kirti%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Kirti Nagar" onclick="location.href='listings/l3.html'">
+        <a class="thumb" href="listings/l3.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg/1280px-Abay_130_residential_complex_facade_at_Abay_Avenue_130k3_in_Almaty.jpg" alt="Sample photo: residential complex facade" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l3.html">2 BHK Apartment — Kirti Nagar</a></h3><p class="specs">2 beds · 2 baths · 1,450 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%202%20BHK%20Apartment%20in%20Kirti%20Nagar%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Kirti Nagar" onclick="location.href='listings/l4.html'">
+        <a class="thumb" href="listings/l4.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg/1280px-House_facade_in_%C3%8Ele_d%27Orl%C3%A9ans%2C_Quebec_city%2C_Quebec%2C_Canada202204-23.jpg" alt="Sample photo: house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l4.html">3 BHK Independent Floor — Kirti Nagar</a></h3><p class="specs">3 beds · 3 baths · 210 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%203%20BHK%20Independent%20Floor%20in%20Kirti%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="rent" data-area="Kirti Nagar" onclick="location.href='listings/l5.html'">
+        <a class="thumb" href="listings/l5.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="Sample photo: New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="badge rent">For Rent</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l5.html">3 BHK Apartment — Kirti Nagar</a></h3><p class="specs">3 beds · 2 baths · 2,100 sq ft</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%203%20BHK%20Apartment%20in%20Kirti%20Nagar%20%28For%20Rent%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+      <article class="lcard" data-type="sale" data-area="Kirti Nagar" onclick="location.href='listings/l6.html'">
+        <a class="thumb" href="listings/l6.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg/1280px-Marine_House_Facade%2C_Fremantle%2C_May_2026_01.jpg" alt="Sample photo: modern house facade" loading="lazy" onerror="this.remove()"><span class="badge">For Sale</span><span class="badge demo">Demo</span></a>
+        <div class="lbody"><h3><a href="listings/l6.html">4 BHK Builder Floor — Kirti Nagar</a></h3><p class="specs">4 beds · 3 baths · 350 sq yd</p><p class="price">Price on request</p><a class="wa-btn" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%27m%20interested%20in%20the%204%20BHK%20Builder%20Floor%20in%20Kirti%20Nagar%20%28For%20Sale%29.%20Please%20share%20details." onclick="event.stopPropagation()" target="_blank" rel="noopener">Enquire on WhatsApp</a></div>
+      </article>
+</div>
+    <p id="nores">No homes match that search yet &mdash; send an enquiry and we will find options for you.</p>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <div class="how-grid">
+      <div>
+        <h2>How it works</h2>
+        <p class="sub">Three simple steps from first message to keys in hand.</p>
+        <div class="step"><span class="num">1</span><div><h3>Share your requirement</h3><p>Budget, area, bedrooms &mdash; tell us on WhatsApp or through the form below.</p></div></div>
+        <div class="step"><span class="num">2</span><div><h3>Visit handpicked homes</h3><p>We shortlist only homes that match, and walk you through them ourselves.</p></div></div>
+        <div class="step"><span class="num">3</span><div><h3>Close with clear paperwork</h3><p>Sale deed, registration and payments &mdash; explained in plain words, nothing hidden.</p></div></div>
       </div>
+      <figure class="how-img">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing property documents" loading="lazy" onerror="this.remove()">
+        <figcaption>Clear paperwork, every time.</figcaption>
+      </figure>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SERVICES -->
-  <section id="services" class="services">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">What We Do</p>
-        <h2>Buy, sell and rent — all under one roof</h2>
-        <p>Whatever your property requirement is, start with a conversation. Tell us what you need and we will discuss how we can help.</p>
-      </div>
-      <div class="cards">
-        <a class="card-link" href="buy.html"><article class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/><path d="m8 11 2 2 4-4"/></svg>
-          </div>
-          <h3>Buy a Property</h3>
-          <p>Looking to buy? Share the kind of property you want, and we will discuss suitable options with you.</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tell us your requirement and budget range</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Discuss available options on a call</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Take the discussion forward in person</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
+<section id="areas">
+  <div class="wrap">
+    <h2>Areas we cover</h2>
+    <p class="sub">Delhi&rsquo;s best neighbourhoods, street by street.</p>
+    <div class="chips">
+      <span class="chip"><b>Kirti Nagar</b></span>
+</div>
+  </div>
+</section>
 
-        <a class="card-link" href="sell.html"><article class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="m19 5-7-3-7 3"/><path d="M5 22h14"/><path d="M5 5v13h14V5"/><path d="M9 22v-4a3 3 0 0 1 6 0v4"/></svg>
-          </div>
-          <h3>Sell Your Property</h3>
-          <p>Have a property to sell? Talk to us about your property and we will discuss the next steps with you.</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Share your property details with us</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Discuss your expectations directly</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Connect with interested buyers</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
+<section class="ins" id="insights">
+  <div class="wrap">
+    <h2>Insights &amp; guides</h2>
+    <p class="sub">Practical reading for buyers and sellers in Delhi.</p>
+    <div class="grid">
+      <a class="icard" href="blog/home-loan-basics.html"><span class="cat">Finance</span><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3><p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/property-registration-delhi.html"><span class="cat">Legal Guide</span><h3>Property Registration in Delhi: Documents You Will Need</h3><p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p><span class="more">Read article &rarr;</span></a>
+      <a class="icard" href="blog/delhi-ncr-market-update.html"><span class="cat">Market Update</span><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3><p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p><span class="more">Read article &rarr;</span></a>
+</div>
+  </div>
+</section>
 
-        <a class="card-link" href="rent.html"><article class="card">
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m11 12 10-10"/><path d="M15 6l3 3"/></svg>
-          </div>
-          <h3>Rent a Property</h3>
-          <p>Need a place on rent, or have one to let out? Reach out and tell us what you are looking for.</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>For tenants looking for a rental</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>For owners who want to let out</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Quick enquiry on call or WhatsApp</li>
-          </ul>
-          
-        <span class="card-more">Learn more &rarr;</span></article></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section id="process">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="kicker">How It Works</p>
-        <h2>Three simple steps</h2>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="num">01</div>
-          <h3>Share your requirement</h3>
-          <p>Call us or send a WhatsApp message. Tell us whether you want to buy, sell or rent, and what you have in mind.</p>
-        </div>
-        <div class="step">
-          <div class="num">02</div>
-          <h3>Discuss your options</h3>
-          <p>We go through your requirement with you on the call and discuss the options and next steps clearly.</p>
-        </div>
-        <div class="step">
-          <div class="num">03</div>
-          <h3>Meet at the office</h3>
-          <p>Visit us at our Kirti Nagar office to take the discussion forward in person, at a time that suits you.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LOCATION -->
-  <section id="location" class="location">
-    <div class="wrap">
-      <div class="loc-grid">
-        <div>
-          <p class="kicker">Visit Us</p>
-          <div class="section-head" style="margin-bottom:0">
-            <h2>Our office in Kirti Nagar</h2>
-          </div>
-          <p class="address-big" style="margin-top:20px">First Floor Office, Furniture Block,<br />69/1, Wholesale Line,<br />Kirti Nagar, Delhi</p>
-          <p class="loc-note">Our office is in the Furniture Block on Wholesale Line in Kirti Nagar, Delhi. Call before you visit so we can be available to attend to you.</p>
-          <div class="loc-actions">
-            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Delhi+Property+Dealer+Furniture+Block+69%2F1+Wholesale+Line+Kirti+Nagar+Delhi" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:19px;height:19px"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              Get Directions
-            </a>
-            
-          </div>
-        </div>
-        <div class="loc-panel">
-          <h3>Serving property enquiries from our Kirti Nagar office</h3>
-          <p>All enquiries — buying, selling and renting — are handled from our office in Kirti Nagar, Delhi. You do not need an appointment to enquire: a call or a WhatsApp message is enough to start.</p>
-          <p>If you are planning to visit, please call <strong>+91 99991 00280</strong> first so we can make sure someone is available to meet you.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  
-<section class="blog-sec" id="insights"><div class="wrap">
-<div class="blog-eyebrow">Insights &amp; News</div>
-<h2>Insights &amp; News</h2>
-<p class="blog-sub">Practical guides and market updates from Delhi Property Dealer — written for buyers and sellers in Kirti Nagar.</p>
-<div class="blog-grid">
-<a class="blog-card" href="blog/home-loan-basics.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Aurora_electronic_calculator_DT210_08.jpg/1280px-Aurora_electronic_calculator_DT210_08.jpg" alt="A calculator" loading="lazy" onerror="this.remove()"><span class="blog-chip">Finance</span></div>
-<div class="blog-body"><h3>Home Loans in India: The Basics Every First-Time Buyer Should Know</h3>
-<p>Eligibility, EMI, fixed vs floating, and the documents banks ask for — the home loan, explained simply.</p>
-<div class="blog-meta">4 Dec 2026 &middot; 6 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/property-registration-delhi.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg" alt="Signing a legal contract" loading="lazy" onerror="this.remove()"><span class="blog-chip">Legal Guide</span></div>
-<div class="blog-body"><h3>Property Registration in Delhi: Documents You Will Need</h3>
-<p>The sale deed, stamp duty, and the registration visit — what the process actually involves, in plain language.</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a><a class="blog-card" href="blog/delhi-ncr-market-update.html">
-<div class="blog-thumb"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/New_Delhi_skyline_at_dusk.jpg/1280px-New_Delhi_skyline_at_dusk.jpg" alt="New Delhi skyline at dusk" loading="lazy" onerror="this.remove()"><span class="blog-chip">Market Update</span></div>
-<div class="blog-body"><h3>Delhi NCR Property Market: What Buyers Should Know in December 2026</h3>
-<p>What is shaping the Delhi NCR market right now, and what should a buyer watch before deciding?</p>
-<div class="blog-meta">3 Dec 2026 &middot; 4 min read</div>
-<div class="blog-more">Read article &rarr;</div></div></a>
-</div><div class="news-block"><div class="news-head">Latest News <span>&middot; Real estate, Delhi NCR</span></div><a class="news-row" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNN0otUTFrX01QYTRKSnZ1ZzQ1aFdVV3BYMjIwSW90azJiOHM3a21DNHViVVhaWW8xaTl1VnVCSDZmazl2WF9pXzc5ZkVvYXRLMno4dnVoNGJZSndicGkwdGE2R2U5V1E3cHlKQ2J5bWQyUHp4N2hoZ1Nwdy1yV1hwUlE4dUNyMGNiZExkRHBabVY1Mms5QWhSR3FHSnVjcG1QU3ow?oc=5" target="_blank" rel="noopener"><span class="news-title">RBI Rate Hike: Home Loan EMIs Set to Rise as Repo Rate Hits 6%</span><span class="news-meta">The Realty Today &middot; 4 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE4wTU1wMWlfdFliUElESzJ1bEtZYmZUZHl0X2w0c09OUEF5WURRRkcxU0tCUXpyWFR6UnNvbHJzLTJHWUZFSm1BaGdRX0N6azdBWkdGV1dFX2R1TXFnSVJjUzluRDZaSnhzN1RMU0ZwWV8zRlhhVTdteGM1RTNLbUZfYzlzNGQyU0RIdXE4TTNra2pybHc?oc=5" target="_blank" rel="noopener"><span class="news-title">Finally, a property price index called &#x27;˜Residex&#x27;</span><span class="news-meta">Mumbai Mirror &middot; 3 Dec 2026</span></a><a class="news-row" href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNdmQtaVJOcGViYXRoS1UyYjNrUE1mUTdVa2JjWU9zazY1UEJxdG9rLTh2YUJkSXhFWVltWlVtTTA0aHFSdzg5b2VQcVFnNGJFNmNDMUd5RHV3VzB0VEkzc2NqZGxESms4RUtCUzEzYk1PX0NGMjNVSE04blViZUxOZ1JBUG5QTGRfZGk0M1lqdHhwQk5qTXhvc21KUDg3NlhsUXVfMDVDWTZnckN4bXI1UU9rQXpmU3U0dUUxRXlJT05yY1dIN08zTmtB0gHSAUFVX3lxTE9abEtzN2pKU21ZVlpBM1FwU1RQcWNKNFBDQlVIak5uT3pMbzZ0X28zdmRFSklybjlxTnFzcnpUbXJRYzdiZDd5YXh2Undad2FzeGw2YzRPZGw5MjJHbTl6OVJFLWFGU0tIcXJMaTMwTXlta1EyeTg1NEpoTzk2UklpdlZ3NVpEU2kzMXctX1h0RG5uZkZqNDJhTU9jcm8yTzAyZm1QZENhenBKX0JIWDBOWDRBQVRYSDNhTVFsTzd5Tm10QWNZTUdoejd3c21md2tadw?oc=5" target="_blank" rel="noopener"><span class="news-title">Real Estate Prices In Delhi-NCR Rise 56% To Rs 1.45 Crore In H1 FY25, Says Anarock Research</span><span class="news-meta">NDTV Profit &middot; 30 Nov 2026</span></a><p class="news-note">News from leading publications &mdash; tap any story to read the full article.</p></div></div></section>
 <section id="contact">
-    <div class="wrap">
-      <div class="contact-grid">
-        <div class="contact-left">
-          <p class="kicker">Contact Us</p>
-          <h2 style="font-size:clamp(1.8rem,3.6vw,2.5rem)">Talk to us about your property requirement</h2>
-          <p class="phone-big"><span>+91 99991 00280</span></p>
-          <p>Call us directly, or send your enquiry on WhatsApp using the form — it opens WhatsApp with your message ready to send.</p>
-          <div class="contact-ctas">
-            
-            
-          </div>
-          <p style="margin-top:22px;font-size:.97rem">
-            <strong style="color:var(--ink)">Office:</strong><br />
-            First Floor Office, Furniture Block, 69/1, Wholesale Line, Kirti Nagar, Delhi
-          </p>
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="sub">Tell us what you are looking for and we will build your shortlist.</p>
+    <div class="contact-grid">
+      <form onsubmit="return sendEnquiry(event)">
+        <label for="fname">Your name</label>
+        <input id="fname" type="text" required placeholder="Full name">
+        <label for="fphone">Phone number</label>
+        <input id="fphone" type="tel" required placeholder="+91">
+        <label>Interested in</label>
+        <div class="ipills">
+          <button type="button" class="ipill on" data-v="Buying a home" onclick="setInt(this)">Buying a home</button>
+          <button type="button" class="ipill" data-v="Selling a property" onclick="setInt(this)">Selling a property</button>
+          <button type="button" class="ipill" data-v="Renting a home" onclick="setInt(this)">Renting a home</button>
         </div>
-
-        <form id="enquiryForm" novalidate>
-          <h3>Send an enquiry on WhatsApp</h3>
-          <p class="form-note">Fill this in and tap the button — WhatsApp will open with your enquiry ready to send to +91 99991 00280.</p>
-          <label>
-            Your name
-            <input type="text" id="fName" name="name" autocomplete="name" placeholder="e.g. Rahul Sharma" />
-          </label>
-          <div>
-            <span style="font-size:.92rem;font-weight:600;display:block;margin-bottom:8px">I want to</span>
-            <div class="radio-row" role="radiogroup" aria-label="I want to">
-              <label><input type="radio" name="intent" value="Buy" checked /> Buy</label>
-              <label><input type="radio" name="intent" value="Sell" /> Sell</label>
-              <label><input type="radio" name="intent" value="Rent" /> Rent</label>
-            </div>
-          </div>
-          <label>
-            Property type
-            <select id="fType" name="type">
-              <option value="">Select (optional)</option>
-              <option>Residential</option>
-              <option>Commercial</option>
-              <option>Plot / Land</option>
-              <option>Other</option>
-            </select>
-          </label>
-          <label>
-            Your requirement
-            <textarea id="fMsg" name="message" placeholder="Briefly describe what you are looking for…"></textarea>
-          </label>
-          <button type="submit" class="btn btn-wa" style="width:100%">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
-            Send Enquiry on WhatsApp
-          </button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap foot">
-    <div>
-      <p class="fbrand" style="color:var(--ink);font-size:1.02rem">Delhi Property Dealer</p>
-      <p style="margin-top:6px">First Floor Office, Furniture Block, 69/1, Wholesale Line, Kirti Nagar, Delhi</p>
-    </div>
-    <div>
-      <p>Buy · Sell · Rent</p>
-      <p style="margin-top:6px"><span>+91 99991 00280</span> &nbsp;·&nbsp; </p>
+        <label for="fmsg">Message</label>
+        <textarea id="fmsg" rows="4" placeholder="Area, budget, bedrooms&hellip;"></textarea>
+        <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+      </form>
+      <div class="cinfo">
+        <h3>Visit or reach us</h3>
+        <p><b>Phone:</b> +91 99991 00280</p>
+</div>
     </div>
   </div>
-</footer>
+</section>
+
+<footer><b>Delhi Property Dealer</b> &middot; Kirti Nagar, Delhi &middot; +91 99991 00280</footer>
+
+<a class="fab" href="https://wa.me/919999100280?text=Hello%20Delhi%20Property%20Dealer%2C%20I%20am%20looking%20for%20a%20property.%20Please%20help%20me%20with%20options." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"></a>
 
 <script>
-  (function () {
-    var form = document.getElementById('enquiryForm');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var name = document.getElementById('fName').value.trim();
-      var type = document.getElementById('fType').value.trim();
-      var msg = document.getElementById('fMsg').value.trim();
-      var intentEl = form.querySelector('input[name="intent"]:checked');
-      var intent = intentEl ? intentEl.value : 'Buy';
-      var lines = ['Hello Delhi Property Dealer,', 'I am interested in: ' + intent];
-      if (type) lines.push('Property type: ' + type);
-      if (msg) lines.push('My requirement: ' + msg);
-      if (name) lines.push('My name: ' + name);
-      var text = encodeURIComponent(lines.join('\n'));
-      window.open('https://wa.me/919999100280?text=' + text, '_blank', 'noopener');
-    });
-  })();
+var mode='sale', interest='Buying a home';
+function setMode(m){mode=m;document.querySelectorAll('.tog').forEach(function(b){b.classList.toggle('on',b.dataset.mode===m)});applyFilter();}
+function applyFilter(){var q=document.getElementById('q').value.toLowerCase().trim(),n=0;document.querySelectorAll('.lcard').forEach(function(c){var ok=c.dataset.type===mode&&(!q||c.dataset.area.toLowerCase().indexOf(q)>-1);c.style.display=ok?'':'none';if(ok)n++;});document.getElementById('nores').style.display=n?'none':'block';}
+function goSearch(){applyFilter();document.getElementById('listings').scrollIntoView({behavior:'smooth'});}
+function setInt(b){interest=b.dataset.v;document.querySelectorAll('.ipill').forEach(function(p){p.classList.toggle('on',p===b)});}
+function sendEnquiry(e){e.preventDefault();var t='Hello Delhi Property Dealer, I am '+document.getElementById('fname').value+' ('+document.getElementById('fphone').value+'). I am interested in '+interest+'. '+document.getElementById('fmsg').value;window.open('https://wa.me/919999100280?text='+encodeURIComponent(t),'_blank');return false;}
 </script>
 </body>
 </html>
