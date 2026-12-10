@@ -1,0 +1,78 @@
+{
+ "slug": "manjeet-associates",
+ "client_display_name": "Manjeet Associates",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "north",
+ "style": "fresh_monsoon",
+ "headline_variant": "H5",
+ "locked": true,
+ "phone": "+91 98712 42503",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Step Into Your Future",
+   "line2": "with Manjeet Associates"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad",
+   "portal": "notepad sketch"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "The highlighted window",
+   "portal": "the highlighted unit window on the board"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "Ribbon-tied, finally ours",
+   "portal": "front door"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp",
+   "portal": "bedroom window"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Manjeet Associates",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 493,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 762,178,163,164, Liberation Sans Bold 27px, 2 lines (Manjeet/Associates), dark text on panel through window, verified full-size (2nd attempt)",
+ "group": "S03-north-fresh_monsoon-g1"
+}
