@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with A. M. Builders and Property Dealers",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "client_display_name": "A. M. Builders and Property Dealers",
+ "headline_variant": "H1",
+ "hero_weight_kb": 465,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S03-north-documentary_natural-g1 (status done); s6 left blank (nameboard too small for 35-char name, wordmark-only fallback); PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": "+91 90500 00809",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Sketch",
+   "line": "A dream drawn on paper",
+   "portal": "notepad sketch"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Planning it together",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "Choosing the Unit",
+   "line": "The one on the board",
+   "portal": "the highlighted unit window on the board"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "A ribbon-tied handover",
+   "portal": "front door"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp",
+   "portal": "bedroom window"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With A. M. Builders and Property Dealers",
+   "portal": null
+  }
+ ],
+ "slug": "a-m-builders-and-property-dealers",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "documentary_natural",
+ "group_id": "S03-north-documentary_natural-g1",
+ "nameboard": "blank — window board ~140x85px too small for 35-char name at >=18px font; wordmark-only fallback"
+}
