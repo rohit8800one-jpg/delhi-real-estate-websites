@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Bhakti Real Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Every Dream",
+   "line2": "Starts Small.",
+   "sub": "Every Dream Starts Small."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Yours.",
+   "line2": "Finally.",
+   "sub": "Yours. Finally."
+  }
+ ],
+ "client_display_name": "Bhakti Real Estate",
+ "headline_variant": "H3",
+ "hero_weight_kb": 488,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client (s2 phone portal substituted with laptop screen per task rule), s3-s6 copied from shared group S02-north-soft_morning_pastel-g1 (status done; group.json lives in raw/); name composited onto wooden wall board in s6 (rect 855,240,120,185, 34px, lines Bhakti|Real|Estate, light text) before composite; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": "+91 95555 86666",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Small Room, Big Dreams",
+   "line": "Studying under one bulb",
+   "portal": "room window with distant city lights"
+  },
+  {
+   "n": 2,
+   "title": "First Success",
+   "line": "A result worth celebrating",
+   "portal": "laptop screen (phone substituted)"
+  },
+  {
+   "n": 3,
+   "title": "Night Shift",
+   "line": "Saving, one night at a time",
+   "portal": "laptop screen showing a savings milestone"
+  },
+  {
+   "n": 4,
+   "title": "The Site Visit",
+   "line": "Proud parents at the gate",
+   "portal": "project's main gate arch"
+  },
+  {
+   "n": 5,
+   "title": "The Promise Signed",
+   "line": "Papers signed, blessings given",
+   "portal": "key in an open palm"
+  },
+  {
+   "n": 6,
+   "title": "Yours, Finally",
+   "line": "With Bhakti Real Estate",
+   "portal": null
+  }
+ ],
+ "slug": "bhakti-real-estate",
+ "story": "S02",
+ "story_name": "From Struggle to Dream",
+ "style": "soft_morning_pastel",
+ "group_id": "S02-north-soft_morning_pastel-g1",
+ "nameboard": "named — wooden wall board rect 855,240,120,185, 34px Liberation Sans Bold, light text, verified full-size + 390px phone check"
+}

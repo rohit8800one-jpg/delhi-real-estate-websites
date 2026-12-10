@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Best Homes Real Estate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "She Made",
+   "line2": "a Promise.",
+   "sub": "She Made a Promise."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name.",
+   "sub": "A Home in Her Mother's Name."
+  }
+ ],
+ "client_display_name": "Best Homes Real Estate",
+ "headline_variant": "H1",
+ "hero_weight_kb": 647,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S05-north-fresh_monsoon-g1 (status done); name composited onto dark wooden board in s6 (rect 828,159,170,172, 25px, lines Best Homes|Real Estate, light text) before composite; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": "+91 96439 30659",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Late Nights",
+   "line": "Working for her promise",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Mother's night shift",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Her name on the papers",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A gift for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Mother's Kitchen",
+   "line": "With Best Homes Real Estate",
+   "portal": null
+  }
+ ],
+ "slug": "best-homes-real-estate",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "style": "fresh_monsoon",
+ "group_id": "S05-north-fresh_monsoon-g1",
+ "nameboard": "named — dark wooden board rect 828,159,170,172, 25px Liberation Sans Bold, light text, verified full-size + 390px phone check"
+}
