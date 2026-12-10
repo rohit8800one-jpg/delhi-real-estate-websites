@@ -1,0 +1,76 @@
+{
+ "brand": {
+  "accent": "#D98E32",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Home Is Where",
+   "line2": "Sukhdham Real Estate Takes You"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "client_display_name": "Sukhdham Real Estate",
+ "headline_variant": "H4",
+ "hero_weight_kb": 607,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group, named) kept as-is; s1-s2 generated once each with the keep-out rule (people only in the outer 15% bands, portal filling exactly the central 50%); s3-s5 copied from shared group S06-north-festive_lights-g1. PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels. s1 portal substituted laptop screen for the playbook phone screen per the worker brief.",
+ "phone": "+91 95557 68604",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "line": "A property video on the phone",
+   "n": 1,
+   "portal": "laptop screen",
+   "title": "Far From Home"
+  },
+  {
+   "line": "Sunrise over the city",
+   "n": 2,
+   "portal": "airplane window",
+   "title": "Descending Home"
+  },
+  {
+   "line": "The drive home",
+   "n": 3,
+   "portal": "car windshield",
+   "title": "Airport Hugs"
+  },
+  {
+   "line": "With the representative",
+   "n": 4,
+   "portal": "project gate",
+   "title": "Walking the Plot"
+  },
+  {
+   "line": "Paperwork, family approving",
+   "n": 5,
+   "portal": "laptop screen",
+   "title": "Handshake Day"
+  },
+  {
+   "line": "With Sukhdham Real Estate",
+   "n": 6,
+   "portal": null,
+   "title": "Rooted Again"
+  }
+ ],
+ "slug": "sukhdham-real-estate",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "style": "festive_lights"
+}
