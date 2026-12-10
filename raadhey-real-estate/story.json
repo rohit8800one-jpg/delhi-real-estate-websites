@@ -1,0 +1,78 @@
+{
+ "slug": "raadhey-real-estate",
+ "client_display_name": "Raadhey Real Estate",
+ "story": "S07",
+ "story_name": "Three Generations, One Roof",
+ "cast": "north",
+ "style": "soft_morning_pastel",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 87004 81679",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Raadhey Real Estate"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Room for",
+   "line2": "Everyone."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Three Generations.",
+   "line2": "One Roof."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Drawing",
+   "line": "A grandchild's big house",
+   "portal": "the drawing"
+  },
+  {
+   "n": 2,
+   "title": "The Plan Table",
+   "line": "Sheets spread, everyone talking",
+   "portal": "plan sheet"
+  },
+  {
+   "n": 3,
+   "title": "Into the Garden",
+   "line": "Running through the gate",
+   "portal": "garden gate"
+  },
+  {
+   "n": 4,
+   "title": "Moving Day",
+   "line": "Grandfather carries the heirloom",
+   "portal": "prayer/heirloom-corner door"
+  },
+  {
+   "n": 5,
+   "title": "Dinner Together",
+   "line": "Three generations, one table",
+   "portal": "dining-room window"
+  },
+  {
+   "n": 6,
+   "title": "Terrace at Dusk",
+   "line": "With Raadhey Real Estate",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 762,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 114,66,367,128, Liberation Sans Bold 49px, 2 lines (Raadhey Real/Estate), dark text on wood board, verified full-size",
+ "group": "S07-north-soft_morning_pastel-g1"
+}
