@@ -1,0 +1,78 @@
+{
+ "slug": "good-earth-realty",
+ "client_display_name": "Good Earth Realty",
+ "story": "S06",
+ "story_name": "The NRI Returns",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 96676 77723",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Good Earth Realty"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Coming",
+   "line2": "Home."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Rooted",
+   "line2": "Again."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Far From Home",
+   "line": "A property video at dusk",
+   "portal": "laptop screen (property video)"
+  },
+  {
+   "n": 2,
+   "title": "Descending Home",
+   "line": "Sunrise over the city",
+   "portal": "airplane window"
+  },
+  {
+   "n": 3,
+   "title": "Airport Hugs",
+   "line": "The car ride home",
+   "portal": "car windshield"
+  },
+  {
+   "n": 4,
+   "title": "Walking the Project",
+   "line": "With the representative",
+   "portal": "project gate"
+  },
+  {
+   "n": 5,
+   "title": "Handshake Day",
+   "line": "Paperwork, family approving",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 6,
+   "title": "Rooted Again",
+   "line": "With Good Earth Realty",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 576,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 78,122,274,271, Liberation Sans Bold 69px, 3 lines (Good/Earth/Realty), light cream text, verified full-size",
+ "group": "S06-north-golden_hour_cinematic-g1"
+}

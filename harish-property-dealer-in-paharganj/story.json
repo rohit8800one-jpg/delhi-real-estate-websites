@@ -1,0 +1,78 @@
+{
+ "slug": "harish-property-dealer-in-paharganj",
+ "client_display_name": "Harish Property Dealer In Paharganj",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "cast": "north",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 92139 23366",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Harish Property Dealer In Paharganj"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Sketching Dreams",
+   "line": "A layout on a notepad",
+   "portal": "notepad sketch"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Holding hands, planning ahead",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "Choosing Our Unit",
+   "line": "The highlighted window",
+   "portal": "the highlighted unit window on the board"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "Ribbon-tied, finally ours",
+   "portal": "front door"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp",
+   "portal": "bedroom window"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Harish Property Dealer In Paharganj",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 507,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 708,188,219,159, Liberation Sans Bold 25px, 3 lines (Harish Property/Dealer In/Paharganj), light cream text, verified full-size + 390px",
+ "group": "S03-north-festive_lights-g1"
+}

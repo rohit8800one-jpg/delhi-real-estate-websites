@@ -1,0 +1,78 @@
+{
+ "slug": "gola-associates",
+ "client_display_name": "Gola Associates",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "cast": "north",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "phone": "+91 98681 73928",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Gola Associates"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "She Made",
+   "line2": "a Promise."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Working Late",
+   "line": "Her mother's photo nearby",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Nights that built a dream",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Booking papers, her name",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A small box for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand, through the door",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Own Corner",
+   "line": "With Gola Associates",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 526,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 552,98,148,124, Liberation Sans Bold 24px, 2 lines (Gola/Associates), light cream text on wood, verified full-size + 390px",
+ "group": "S05-north-festive_lights-g1"
+}
