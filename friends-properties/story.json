@@ -1,0 +1,78 @@
+{
+ "slug": "friends-properties",
+ "client_display_name": "Friends Properties",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "cast": "north",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H4",
+ "locked": true,
+ "phone": "+91 99999 65676",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Home Is Where",
+   "line2": "Friends Properties Takes You"
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Welcome",
+   "line2": "Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Cramped Mornings",
+   "line": "Breakfast in a rented flat",
+   "portal": "brochure cover"
+  },
+  {
+   "n": 2,
+   "title": "The Site Visit",
+   "line": "A model of the dream",
+   "portal": "model's miniature main gate"
+  },
+  {
+   "n": 3,
+   "title": "Booking Day",
+   "line": "Signing the papers",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "An open door, finally",
+   "portal": "open front door"
+  },
+  {
+   "n": 5,
+   "title": "First Entry",
+   "line": "Sweets, a lamp, a new home",
+   "portal": "living-room window with evening light"
+  },
+  {
+   "n": 6,
+   "title": "Welcome Home",
+   "line": "With Friends Properties",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 478,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
+ "nameboard": "named: rect 687,97,266,211, Liberation Sans Bold 47px, 2 lines (Friends/Properties), dark text, verified full-size",
+ "group": "S01-north-golden_hour_cinematic-g1"
+}

@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dwarka Properties Ishant",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "Plan. Choose.",
+   "line2": "Commit.",
+   "sub": "Plan. Choose. Commit."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Our First",
+   "line2": "Home.",
+   "sub": "Our First Home."
+  }
+ ],
+ "client_display_name": "Dwarka Properties Ishant",
+ "headline_variant": "H1",
+ "hero_weight_kb": 513,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S03-north-fresh_monsoon-g1 (status done); nameboard BLANK — first attempt (rect 629,179,232,167, 41px) overlapped the woman's head/hair in front of the panel's left half, so the composite was reverted to the blank s6; visible strip too narrow for the name at >=18px; wordmark-only fallback, logged in C01-needs_review.csv; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": null,
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Sketch",
+   "line": "A dream drawn on paper",
+   "portal": "notepad sketch"
+  },
+  {
+   "n": 2,
+   "title": "The Loan Desk",
+   "line": "Planning it together",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "Choosing the Unit",
+   "line": "The one on the board",
+   "portal": "highlighted unit window on the board"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "A ribbon-tied handover",
+   "portal": "front door"
+  },
+  {
+   "n": 5,
+   "title": "Crossing the Threshold",
+   "line": "Sweets and a lamp",
+   "portal": "bedroom window"
+  },
+  {
+   "n": 6,
+   "title": "Our First Home",
+   "line": "With Dwarka Properties Ishant",
+   "portal": null
+  }
+ ],
+ "slug": "dwarka-properties-ishant",
+ "story": "S03",
+ "story_name": "Newlyweds' First Key",
+ "style": "fresh_monsoon",
+ "group_id": "S03-north-fresh_monsoon-g1",
+ "nameboard": "BLANK — first nameboard attempt overlapped the woman's head/hair (panel half-hidden); reverted to blank, wordmark-only fallback, logged in C01-needs_review.csv"
+}
