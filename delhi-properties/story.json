@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Delhi Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "She Made",
+   "line2": "a Promise.",
+   "sub": "She Made a Promise."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "A Home in Her",
+   "line2": "Mother's Name.",
+   "sub": "A Home in Her Mother's Name."
+  }
+ ],
+ "client_display_name": "Delhi Properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 530,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S05-north-golden_hour_cinematic-g1 (status done); name composited onto hanging wooden board in s6 (rect 112,136,206,138, 36px, lines Delhi|Properties, light text) before composite; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": "+91 88600 72229",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Late Nights",
+   "line": "Working for her promise",
+   "portal": "photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Sewing Machine",
+   "line": "Mother's night shift",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "Signing Alone",
+   "line": "Her name on the papers",
+   "portal": "laptop screen"
+  },
+  {
+   "n": 4,
+   "title": "The Key Box",
+   "line": "A gift for mother",
+   "portal": "key-box lid opening"
+  },
+  {
+   "n": 5,
+   "title": "Mother Enters",
+   "line": "Hand in hand",
+   "portal": "front door"
+  },
+  {
+   "n": 6,
+   "title": "Her Mother's Kitchen",
+   "line": "With Delhi Properties",
+   "portal": null
+  }
+ ],
+ "slug": "delhi-properties",
+ "story": "S05",
+ "story_name": "The Daughter's Promise",
+ "style": "golden_hour_cinematic",
+ "group_id": "S05-north-golden_hour_cinematic-g1",
+ "nameboard": "named — hanging wooden board rect 112,136,206,138, 36px Liberation Sans Bold, light text, verified full-size + 390px phone check"
+}

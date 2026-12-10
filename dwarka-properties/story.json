@@ -1,0 +1,81 @@
+{
+ "brand": {
+  "accent": "#D9A7A0",
+  "primary": "#101A35"
+ },
+ "cast": "north",
+ "chapters": [
+  {
+   "label": "01 · The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Dwarka Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 · The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming.",
+   "sub": "A Little One Is Coming."
+  },
+  {
+   "label": "03 · The Home",
+   "line1": "Room to",
+   "line2": "Grow.",
+   "sub": "Room to Grow."
+  }
+ ],
+ "client_display_name": "Dwarka Properties",
+ "headline_variant": "H1",
+ "hero_weight_kb": 481,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "locked": true,
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S10-north-soft_morning_pastel-g1 (status done); nameboard BLANK — shared s6 grey panel rect 719,141,101,138 too narrow for 'Dwarka Properties' at >=18px (nameboard.py REFUSED, exit 2), wordmark-only fallback, logged in C01-needs_review.csv; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "phone": "+91 98711 75439",
+ "project_type": "mixed",
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Tiny Room",
+   "line": "Painting for two",
+   "portal": "ultrasound photo frame"
+  },
+  {
+   "n": 2,
+   "title": "The Crib",
+   "line": "A corner too small",
+   "portal": "window"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "A hand on her belly",
+   "portal": "sample-flat door"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 5,
+   "title": "The Nursery",
+   "line": "First night home",
+   "portal": "nursery doorway"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Dwarka Properties",
+   "portal": null
+  }
+ ],
+ "slug": "dwarka-properties",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "style": "soft_morning_pastel",
+ "group_id": "S10-north-soft_morning_pastel-g1",
+ "nameboard": "BLANK — shared s6 grey panel too narrow for name at >=18px (nameboard.py REFUSED); wordmark-only fallback, logged in C01-needs_review.csv"
+}
