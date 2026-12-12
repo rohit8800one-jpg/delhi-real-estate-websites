@@ -1,0 +1,78 @@
+{
+ "slug": "vaishnavi-properties",
+ "client_display_name": "VAISHNAVI PROPERTIES",
+ "story": "S09",
+ "story_name": "The Smart Investor",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H2",
+ "locked": true,
+ "phone": "+91 98712 29439",
+ "project_type": "mixed",
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D9A7A0"
+ },
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Your Story Begins",
+   "line2": "with VAISHNAVI PROPERTIES"
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Look Where the City",
+   "line2": "Is Growing."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Decide With",
+   "line2": "Clarity."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Desk",
+   "line": "Comparing savings options",
+   "portal": "laptop chart"
+  },
+  {
+   "n": 2,
+   "title": "The Growth Map",
+   "line": "Where the city is heading",
+   "portal": "tablet screen"
+  },
+  {
+   "n": 3,
+   "title": "The Site Visit",
+   "line": "New roads, new infrastructure",
+   "portal": "car windshield"
+  },
+  {
+   "n": 4,
+   "title": "Clear Titles",
+   "line": "Paperwork, checked twice",
+   "portal": "document folder window"
+  },
+  {
+   "n": 5,
+   "title": "Years Later",
+   "line": "Roads and homes around it",
+   "portal": "binoculars"
+  },
+  {
+   "n": 6,
+   "title": "Decide With Clarity",
+   "line": "With VAISHNAVI PROPERTIES",
+   "portal": null
+  }
+ ],
+ "hero_weight_kb": 593,
+ "images_generated": 3,
+ "images_used": 3,
+ "images_wasted": 0,
+ "method": "Delhi deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "group": "S09-west-fresh_monsoon-g1"
+}
