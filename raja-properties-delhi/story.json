@@ -1,0 +1,91 @@
+{
+ "slug": "raja-properties-delhi",
+ "client_display_name": "Raja Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98103 21007",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#4E7D7A"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S08-west-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Raja Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind.",
+   "sub": "Leave the Noise Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You.",
+   "sub": "Land That Grows With You."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "Bored kids in the back seat"
+  },
+  {
+   "n": 2,
+   "title": "The Highway Opens",
+   "line": "Green fields ahead"
+  },
+  {
+   "n": 3,
+   "title": "Our Plot",
+   "line": "Soil in their hands"
+  },
+  {
+   "n": 4,
+   "title": "First Sapling",
+   "line": "Planted together"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire and cots"
+  },
+  {
+   "n": 6,
+   "title": "Land That Grows",
+   "line": "With Raja Properties"
+  }
+ ],
+ "hero_weight_kb": 703,
+ "scene_sizes_kb": {
+  "s1": 81,
+  "s2": 95,
+  "s3": 131,
+  "s4": 142,
+  "s5": 130,
+  "s6": 121
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Delhi deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named-truncated",
+ "defects": [
+  "s1-v2 kept: windshield large centre-left, children's faces graze paste zone; v1 worse (windshield huge centre-right, parents' faces in zone); comp1 paste sits inside the windshield, reads clean",
+  "s2-v2 kept: mirror huge centre-right, parents' faces graze paste zone; v1 worse (mirror centre-left, children's faces in zone); comp2 paste sits inside the mirror, reads clean",
+  "pre-existing shared-group defects: s3 wooden gate reads more like a fence; portal less distinct than group 1, but the comp4 paste still sits inside it; s4 marker-board top edge sticks out above the comp5 paste; s5 telescope eyepiece is small relative to the central square; no faces or hands inside any paste zone"
+ ]
+}
