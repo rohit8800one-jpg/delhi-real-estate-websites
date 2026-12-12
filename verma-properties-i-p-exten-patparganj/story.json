@@ -1,0 +1,91 @@
+{
+ "slug": "verma-properties-i-p-exten-patparganj",
+ "client_display_name": "Verma Properties I.P. Exten, Patparganj",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98108 60818",
+ "story": "S04",
+ "story_name": "A Gift for Parents",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H3",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S04-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Verma Properties I.P. Exten, Patparganj",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Promise",
+   "line2": "Kept.",
+   "sub": "A Promise Kept."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "For Those Who",
+   "line2": "Gave Us Everything.",
+   "sub": "For Those Who Gave Us Everything."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "The Video Call",
+   "line": "Miles apart, close at heart"
+  },
+  {
+   "n": 2,
+   "title": "The Old House",
+   "line": "Mother at the window"
+  },
+  {
+   "n": 3,
+   "title": "Choosing for Them",
+   "line": "A home for his parents"
+  },
+  {
+   "n": 4,
+   "title": "The Surprise Drive",
+   "line": "Parents arrive"
+  },
+  {
+   "n": 5,
+   "title": "Stepping In",
+   "line": "Father touches the wall"
+  },
+  {
+   "n": 6,
+   "title": "Dinner Together",
+   "line": "With Verma Properties I.P. Exten, Patparganj"
+  }
+ ],
+ "hero_weight_kb": 688,
+ "scene_sizes_kb": {
+  "s1": 99,
+  "s2": 117,
+  "s3": 107,
+  "s4": 124,
+  "s5": 121,
+  "s6": 116
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Delhi deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "nameboard refused: ",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v2 kept: laptop large centre-left, no real face in paste zone (parents on the call screen are portal content); v1 worse (laptop right, daughter's face in zone); comp1 paste sits inside the laptop screen, reads clean",
+  "s2-v2 kept: window large centre-right, mother's face grazes paste left edge; v1 worse (window bottom-left, mother's face in zone); comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defect: s5 father's face right cheek slightly cut by paste edge (minor)"
+ ]
+}
