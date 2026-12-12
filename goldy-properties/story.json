@@ -1,0 +1,91 @@
+{
+ "slug": "goldy-properties",
+ "client_display_name": "Goldy Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 98181 13826",
+ "story": "S08",
+ "story_name": "The Weekend Escape",
+ "cast": "west",
+ "style": "golden_hour_cinematic",
+ "headline_variant": "H3",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#C9A35C"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S08-west-golden_hour_cinematic-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Every Dream Needs",
+   "line2": "a Home. Goldy Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Leave the Noise",
+   "line2": "Behind.",
+   "sub": "Leave the Noise Behind."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Land That Grows",
+   "line2": "With You.",
+   "sub": "Land That Grows With You."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Stuck in Traffic",
+   "line": "Bored kids in the back seat"
+  },
+  {
+   "n": 2,
+   "title": "The Highway Opens",
+   "line": "Green fields ahead"
+  },
+  {
+   "n": 3,
+   "title": "Our Plot",
+   "line": "Soil in their hands"
+  },
+  {
+   "n": 4,
+   "title": "First Sapling",
+   "line": "Planted together"
+  },
+  {
+   "n": 5,
+   "title": "Under the Stars",
+   "line": "Bonfire and cots"
+  },
+  {
+   "n": 6,
+   "title": "Land That Grows",
+   "line": "With Goldy Properties"
+  }
+ ],
+ "hero_weight_kb": 763,
+ "scene_sizes_kb": {
+  "s1": 93,
+  "s2": 101,
+  "s3": 147,
+  "s4": 142,
+  "s5": 138,
+  "s6": 140
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Delhi deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "blank (no rect known)",
+ "nameboard_status": "blank",
+ "defects": [
+  "s1-v1 kept: windshield top-right, paste floats as a framed picture over the road at 1->2; 1 regen used (v2: windshield centre-left but mother's + son's faces inside paste zone) so v1 restored",
+  "s2-v2 kept: mirror large centre-right, father's chin grazes paste top-left corner; v1 worse (mirror bottom-left, mother's face in zone); comp2 paste sits inside the mirror, reads clean",
+  "pre-existing shared-group defects: s4 marker-board top edge sticks out above the comp5 paste; s5 mother's face still clipped at its right edge by the comp6 paste"
+ ]
+}
