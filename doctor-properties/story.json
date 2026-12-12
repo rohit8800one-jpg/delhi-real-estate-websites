@@ -1,0 +1,91 @@
+{
+ "slug": "doctor-properties",
+ "client_display_name": "Doctor Properties",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 99991 80818",
+ "story": "S01",
+ "story_name": "The Happy Family",
+ "cast": "west",
+ "style": "fresh_monsoon",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#4E7D7A"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S01-west-fresh_monsoon-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Doctor Properties",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "Visit. Decide.",
+   "line2": "Book.",
+   "sub": "Visit. Decide. Book."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Welcome",
+   "line2": "Home.",
+   "sub": "Welcome Home."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Cramped Mornings",
+   "line": "Breakfast in a rented flat"
+  },
+  {
+   "n": 2,
+   "title": "The Site Visit",
+   "line": "A model of the dream"
+  },
+  {
+   "n": 3,
+   "title": "Booking Day",
+   "line": "Signing the papers"
+  },
+  {
+   "n": 4,
+   "title": "The Keys",
+   "line": "An open door, finally"
+  },
+  {
+   "n": 5,
+   "title": "First Entry",
+   "line": "Sweets, a lamp, a new home"
+  },
+  {
+   "n": 6,
+   "title": "Welcome Home",
+   "line": "With Doctor Properties"
+  }
+ ],
+ "hero_weight_kb": 613,
+ "scene_sizes_kb": {
+  "s1": 95,
+  "s2": 104,
+  "s3": 89,
+  "s4": 108,
+  "s5": 107,
+  "s6": 107
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Delhi deep-crawl reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v1 kept: brochure large centre-right, parents' faces graze paste zone; v2 worse (brochure centre-left, children + father faces in zone); comp1 paste sits inside the brochure, reads clean",
+  "s2-v2 kept: model gate huge centre-right, parents' faces graze paste zone; v1 worse (gate small bottom-left below paste zone, children's faces in zone); comp2 paste sits inside the model gate, reads clean",
+  "pre-existing shared-group defects: s3 mother's face reaches ~30% (5% into paste zone) and her pen hand touches the paste's lower-left corner; comp3 shows the paste edge aligning at her nose tip with no visible slice - kept; s4 key teeth graze ~2% into the paste zone; negligible, kept; s5 son's face grazes ~2% into the paste zone; negligible, kept"
+ ]
+}
