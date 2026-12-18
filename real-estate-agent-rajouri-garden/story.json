@@ -1,6 +1,6 @@
 {
  "slug": "real-estate-agent-rajouri-garden",
- "client_display_name": "Property Hub — Real Estate Agent Rajouri Garden",
+ "client_display_name": "Property Hub — Real Estate Agent Delhi",
  "story": "S01",
  "story_name": "The Happy Family",
  "cast": "north",
@@ -17,7 +17,7 @@
   {
    "label": "01 · The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Property Hub — Real Estate Agent Rajouri Garden"
+   "line2": "with Property Hub — Real Estate Agent Delhi"
   },
   {
    "label": "02 · The Decision",
@@ -64,7 +64,7 @@
   {
    "n": 6,
    "title": "Welcome Home",
-   "line": "With Property Hub — Real Estate Agent Rajouri Garden",
+   "line": "With Property Hub — Real Estate Agent Delhi",
    "portal": null
   }
  ],
@@ -73,6 +73,6 @@
  "images_used": 3,
  "images_wasted": 0,
  "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
- "nameboard": "named: rect 685,150,270,210, Liberation Sans Bold 28px, 3 lines (Property Hub/Real Estate Agent/Rajouri Garden), dark text on white board, verified full-size",
+ "nameboard": "named: rect 685,150,270,210, Liberation Sans Bold 28px, 3 lines (Property Hub/Real Estate Agent/Delhi), dark text on white board, verified full-size",
  "group": "S01-north-fresh_monsoon-g1"
 }

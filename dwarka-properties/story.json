@@ -8,7 +8,7 @@
   {
    "label": "01 · The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Dwarka Properties",
+   "line2": "with Delhi Properties",
    "sub": "Scroll to begin your story."
   },
   {
@@ -24,14 +24,14 @@
    "sub": "Room to Grow."
   }
  ],
- "client_display_name": "Dwarka Properties",
+ "client_display_name": "Delhi Properties",
  "headline_variant": "H1",
  "hero_weight_kb": 481,
  "images_generated": 3,
  "images_used": 3,
  "images_wasted": 0,
  "locked": true,
- "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S10-north-soft_morning_pastel-g1 (status done); nameboard BLANK — shared s6 grey panel rect 719,141,101,138 too narrow for 'Dwarka Properties' at >=18px (nameboard.py REFUSED, exit 2), wordmark-only fallback, logged in C01-needs_review.csv; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
+ "method": "v2 mechanical backwards composite (pilot composite.py): s1/s2 unique per client, s3-s6 copied from shared group S10-north-soft_morning_pastel-g1 (status done); nameboard BLANK — shared s6 grey panel rect 719,141,101,138 too narrow for 'Delhi Properties' at >=18px (nameboard.py REFUSED, exit 2), wordmark-only fallback, logged in C01-needs_review.csv; PIL paste at exactly 50% centre, pixel-diff 0 all 5 composites.",
  "phone": "+91 98711 75439",
  "project_type": "mixed",
  "scenes": [
@@ -68,7 +68,7 @@
   {
    "n": 6,
    "title": "First Steps",
-   "line": "With Dwarka Properties",
+   "line": "With Delhi Properties",
    "portal": null
   }
  ],

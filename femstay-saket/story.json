@@ -1,6 +1,6 @@
 {
  "slug": "femstay-saket",
- "client_display_name": "Femstay Saket",
+ "client_display_name": "Femstay Delhi",
  "story": "S07",
  "story_name": "Three Generations, One Roof",
  "cast": "north",
@@ -17,7 +17,7 @@
   {
    "label": "01 · The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Femstay Saket"
+   "line2": "with Femstay Delhi"
   },
   {
    "label": "02 · The Decision",
@@ -64,7 +64,7 @@
   {
    "n": 6,
    "title": "Terrace at Dusk",
-   "line": "With Femstay Saket",
+   "line": "With Femstay Delhi",
    "portal": null
   }
  ],
@@ -73,6 +73,6 @@
  "images_used": 3,
  "images_wasted": 1,
  "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
- "nameboard": "named: rect 97,125,336,190, Liberation Sans Bold 72px, 2 lines (Femstay/Saket), light cream text on wood, verified full-size",
+ "nameboard": "named: rect 97,125,336,190, Liberation Sans Bold 72px, 2 lines (Femstay/Delhi), light cream text on wood, verified full-size",
  "group": "S07-north-golden_hour_cinematic-g1"
 }

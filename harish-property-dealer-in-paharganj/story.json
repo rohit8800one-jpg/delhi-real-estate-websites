@@ -1,6 +1,6 @@
 {
  "slug": "harish-property-dealer-in-paharganj",
- "client_display_name": "Harish Property Dealer In Paharganj",
+ "client_display_name": "Harish Property Dealer In Delhi",
  "story": "S03",
  "story_name": "Newlyweds' First Key",
  "cast": "north",
@@ -17,7 +17,7 @@
   {
    "label": "01 · The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Harish Property Dealer In Paharganj"
+   "line2": "with Harish Property Dealer In Delhi"
   },
   {
    "label": "02 · The Decision",
@@ -64,7 +64,7 @@
   {
    "n": 6,
    "title": "Our First Home",
-   "line": "With Harish Property Dealer In Paharganj",
+   "line": "With Harish Property Dealer In Delhi",
    "portal": null
   }
  ],
@@ -73,6 +73,6 @@
  "images_used": 3,
  "images_wasted": 0,
  "method": "v2 mechanical backwards rebuild (S05 method): s6 anchor (shared group scene, nameboard composited per client); s1-s2 per-client generations with the per-client character sheet as reference; PIL pasted the already-composited next scene scaled to exactly 50% into the exact centre (nested-rectangle smoothstep feather, 16px ramp); pixel-diff = 0 in the inner paste region for all 5 composites. No AI tool was asked to preserve pasted pixels.",
- "nameboard": "named: rect 708,188,219,159, Liberation Sans Bold 25px, 3 lines (Harish Property/Dealer In/Paharganj), light cream text, verified full-size + 390px",
+ "nameboard": "named: rect 708,188,219,159, Liberation Sans Bold 25px, 3 lines (Harish Property/Dealer In/Delhi), light cream text, verified full-size + 390px",
  "group": "S03-north-festive_lights-g1"
 }
