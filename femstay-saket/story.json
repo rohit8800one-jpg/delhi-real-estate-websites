@@ -1,6 +1,6 @@
 {
  "slug": "femstay-saket",
- "client_display_name": "Femstay Delhi",
+ "client_display_name": "Femstay Saket",
  "story": "S07",
  "story_name": "Three Generations, One Roof",
  "cast": "north",
@@ -17,7 +17,7 @@
   {
    "label": "01 · The Dream",
    "line1": "Find Your Dream Home",
-   "line2": "with Femstay Delhi"
+   "line2": "with Femstay Saket"
   },
   {
    "label": "02 · The Decision",
@@ -64,7 +64,7 @@
   {
    "n": 6,
    "title": "Terrace at Dusk",
-   "line": "With Femstay Delhi",
+   "line": "with Femstay Saket",
    "portal": null
   }
  ],
