@@ -8,7 +8,7 @@
   {
    "label": "01 \u00b7 The Dream",
    "line1": "Step Into Your Future",
-   "line2": "with D.D Kaushik Property\"s"
+   "line2": "with D.D Kaushik Property\"s"s"s"
   },
   {
    "label": "02 \u00b7 The Decision",
@@ -21,7 +21,7 @@
    "line2": "Again."
   }
  ],
- "client_display_name": "D.D Kaushik Property\"s",
+ "client_display_name": "D.D Kaushik Property\"s"s"s",
  "headline_variant": "H5",
  "hero_weight_kb": 669,
  "images_generated": 2,
@@ -64,7 +64,7 @@
    "title": "Handshake Day"
   },
   {
-   "line": "With D.D Kaushik Property\"s",
+   "line": "with D.D Kaushik Property\"s"s"s",
    "n": 6,
    "portal": null,
    "title": "Rooted Again"
